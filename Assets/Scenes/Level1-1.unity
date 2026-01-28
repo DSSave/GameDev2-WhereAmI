@@ -637,21 +637,6 @@ Transform:
   - {fileID: 2888382512316756602}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &1223991773931701841
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 3269973457044517866}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 837c317eab508034caa419937688aaee, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::FadeManager
-  fadeImage: {fileID: 5386200426723693473}
-  fadeDuration: 0.3
-  afterFadeOutDelay: 0.05
 --- !u!198 &1370343643570961755
 ParticleSystem:
   m_ObjectHideFlags: 0
@@ -5610,8 +5595,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5912c300c9e53dc4bbbb30d3f5601ea9, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::LevelLoader
-  transition: {fileID: 3405608247298246825}
-  transitionTime: 1
 --- !u!4 &2888382512316756602
 Transform:
   m_ObjectHideFlags: 0
@@ -5691,7 +5674,6 @@ GameObject:
   - component: {fileID: 4341559765347527980}
   - component: {fileID: 3551306609753166012}
   - component: {fileID: 5386200426723693473}
-  - component: {fileID: 1223991773931701841}
   m_Layer: 5
   m_Name: Image
   m_TagString: Untagged
@@ -5699,28 +5681,6 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!95 &3405608247298246825
-Animator:
-  serializedVersion: 7
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 5343345863606256430}
-  m_Enabled: 1
-  m_Avatar: {fileID: 0}
-  m_Controller: {fileID: 9100000, guid: 933b2cb7522b50749b79f523652c8e21, type: 2}
-  m_CullingMode: 0
-  m_UpdateMode: 0
-  m_ApplyRootMotion: 0
-  m_LinearVelocityBlending: 0
-  m_StabilizeFeet: 0
-  m_AnimatePhysics: 0
-  m_WarningMessage: 
-  m_HasTransformHierarchy: 1
-  m_AllowConstantClipSamplingOptimization: 1
-  m_KeepAnimatorStateOnDisable: 0
-  m_WriteDefaultValuesOnDisable: 0
 --- !u!222 &3551306609753166012
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -6014,15 +5974,15 @@ RectTransform:
   m_GameObject: {fileID: 3269973457044517866}
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1.62, y: 1.56, z: 1}
+  m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 456464563101111367}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0.5, y: 0.5}
-  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchorMin: {x: 0, y: 0}
+  m_AnchorMax: {x: 1, y: 1}
   m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 345, y: 200}
+  m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &4354121629687692301
 MonoBehaviour:
@@ -6210,7 +6170,7 @@ GameObject:
   - component: {fileID: 5726944697647590201}
   - component: {fileID: 176124772216647742}
   - component: {fileID: 4354121629687692301}
-  - component: {fileID: 3405608247298246825}
+  - component: {fileID: 5726944697647590202}
   m_Layer: 5
   m_Name: LevelLoader
   m_TagString: Untagged
@@ -6269,8 +6229,23 @@ Canvas:
   m_AdditionalShaderChannelsFlag: 0
   m_UpdateRectTransformForStandalone: 0
   m_SortingLayerID: 0
-  m_SortingOrder: 0
+  m_SortingOrder: 100
   m_TargetDisplay: 0
+--- !u!114 &5726944697647590202
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5343345863606256430}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 837c317eab508034caa419937688aaee, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::FadeManager
+  fadeImage: {fileID: 5386200426723693473}
+  fadeDuration: 0.3
+  afterFadeOutDelay: 0.5
 --- !u!50 &5855325852036960162
 Rigidbody2D:
   serializedVersion: 5

@@ -28,11 +28,11 @@ public class PlayerController : MonoBehaviour
         inputX = Input.GetAxisRaw("Horizontal");
 
         HandleFlip();
-        Debug.Log(
+        /*Debug.Log(
             $"InputX: {inputX} | " +
             $"VelocityX: {rb.velocity.x:F2} | " +
             $"FacingRight: {facingRight}"
-        );
+        );*/
     }
 
     void FixedUpdate() // ”À√—∫ø‘ ‘° Ï

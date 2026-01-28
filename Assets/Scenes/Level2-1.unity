@@ -532,7 +532,7 @@ MonoBehaviour:
   m_LightType: 4
   m_BlendStyleIndex: 0
   m_FalloffIntensity: 0.5
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_Color: {r: 0.08235294, g: 0.08235294, b: 0.1254902, a: 1}
   m_Intensity: 1
   m_LightVolumeIntensity: 1
   m_LightVolumeEnabled: 0
@@ -954,6 +954,7 @@ GameObject:
   - component: {fileID: 1121171945}
   - component: {fileID: 1121171944}
   - component: {fileID: 1121171943}
+  - component: {fileID: 1121171946}
   m_Layer: 0
   m_Name: Fireflies
   m_TagString: Untagged
@@ -5779,6 +5780,22 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: -90, y: 0, z: 0}
+--- !u!114 &1121171946
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1121171942}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e8f172f2558d9af49b4251ec96635c0b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ParticleLights2D
+  ps: {fileID: 1121171944}
+  lightPrefab: {fileID: 7723490026481515889, guid: bd920f53509071842be520f623da18b4, type: 3}
+  maxLights: 20
+  intensityMultiplier: 1
 --- !u!1 &1188969890
 GameObject:
   m_ObjectHideFlags: 0

@@ -8,7 +8,7 @@ public class FadeManager : MonoBehaviour
 
     public Image fadeImage;
     public float fadeDuration = 0.3f;
-    public float afterFadeOutDelay = 0.05f;
+    public float afterFadeOutDelay = 0.5f;
 
     Coroutine fadeRoutine;
 

@@ -17,22 +17,11 @@ public class DoorTrigger : MonoBehaviour
     // สร้างฟังก์ชันใหม่ที่เป็น IEnumerator เพื่อรองรับ yield return
     private IEnumerator LoadLevelSequence()
     {
-        // ตรวจสอบ FadeManager
         if (FadeManager.Instance != null)
         {
-            // รอจนกว่า FadeIn จะทำงานเสร็จ
-            yield return FadeManager.Instance.FadeIn();
-
-            // รออีก 1 เฟรม (เผื่อไว้ หรือลบออกก็ได้ถ้าไม่จำเป็น)
-            yield return null;
+            yield return FadeManager.Instance.FadeOut();
         }
 
         levelLoader.LoadlNextLevel();
-
-        if (FadeManager.Instance != null)
-        {
-            // รอจนกว่า FadeOut จะทำงานเสร็จ
-            yield return FadeManager.Instance.FadeOut();
-        }
     }
 }

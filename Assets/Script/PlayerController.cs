@@ -1,0 +1,74 @@
+using UnityEngine;
+using UnityEngine.InputSystem;
+
+public class PlayerController : MonoBehaviour
+{
+    [Header("Movement Settings")]
+    [SerializeField] private float maxSpeed = 2.5f; //ความเร็วสูงสุด
+    [SerializeField] private float acceleration = 4.5f; //ความเร่ง
+    [SerializeField] private float deceleration = 8f; //ความหน่วง
+
+    [Header("Optional: Inertia")]
+    [SerializeField] private float drag = 3f; //ความเฉื่อย
+
+    private Rigidbody2D rb;
+    private float inputX;
+    private bool facingRight = true;
+
+    void Start()
+    {
+        rb = GetComponent<Rigidbody2D>();
+        rb.drag = drag;
+
+        
+    }
+
+    void Update()
+    {
+        inputX = Input.GetAxisRaw("Horizontal");
+
+        HandleFlip();
+        Debug.Log(
+            $"InputX: {inputX} | " +
+            $"VelocityX: {rb.velocity.x:F2} | " +
+            $"FacingRight: {facingRight}"
+        );
+    }
+
+    void FixedUpdate() //สำหรับฟิสิกส์
+    {
+        float targetSpeed = inputX * maxSpeed;
+        float speedDiff = targetSpeed - rb.velocity.x; 
+
+        float accelRate = Mathf.Abs(targetSpeed) > 0.01f ? acceleration : deceleration;
+
+        float movement = speedDiff * accelRate;
+
+        rb.AddForce(Vector2.right * movement);
+
+        
+    }
+
+    void HandleFlip()
+    {
+        if (inputX > 0 && !facingRight)
+        {
+            Flip();
+        }
+        else if (inputX < 0 && facingRight)
+        {
+            Flip();
+        }
+    }
+
+    void Flip()
+    {
+        facingRight = !facingRight;
+
+        Vector3 scale = transform.localScale;
+        scale.x *= -1;
+        transform.localScale = scale;
+    }
+
+
+}

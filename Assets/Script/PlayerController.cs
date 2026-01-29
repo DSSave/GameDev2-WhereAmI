@@ -15,6 +15,8 @@ public class PlayerController : MonoBehaviour
     private float inputX;
     private bool facingRight = true;
 
+    public bool canMove = true;
+
     void Start()
     {
         rb = GetComponent<Rigidbody2D>();
@@ -25,6 +27,12 @@ public class PlayerController : MonoBehaviour
 
     void Update()
     {
+        if (!canMove)
+        {
+            GetComponent<Rigidbody2D>().velocity = Vector2.zero;
+            return;
+        }
+
         inputX = Input.GetAxisRaw("Horizontal");
 
         HandleFlip();

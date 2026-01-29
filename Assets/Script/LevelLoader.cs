@@ -24,6 +24,21 @@ public class LevelLoader : MonoBehaviour
 
     public void LoadSpecificLevel(int levelIndex)
     {
-        SceneManager.LoadScene(levelIndex);
+        StartCoroutine(LoadLevelRoutine(levelIndex));
+    }
+
+    IEnumerator LoadLevelRoutine(int sceneIndex)
+    {
+        if (FadeManager.Instance != null)
+        {
+            yield return StartCoroutine(FadeManager.Instance.FadeOut());
+            
+            yield return new WaitForSecondsRealtime(FadeManager.Instance.afterFadeOutDelay);
+        }
+        else
+        {
+            Debug.LogError("LevelLoader: FadeManager instance not found!");
+        }
+        SceneManager.LoadScene(sceneIndex);
     }
 }

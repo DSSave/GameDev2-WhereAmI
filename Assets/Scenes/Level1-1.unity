@@ -741,15 +741,15 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 20
-  m_fontSizeBase: 20
+  m_fontSize: 35
+  m_fontSizeBase: 35
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
   m_fontSizeMax: 72
   m_fontStyle: 2
   m_HorizontalAlignment: 1
-  m_VerticalAlignment: 256
+  m_VerticalAlignment: 512
   m_textAlignment: 65535
   m_characterSpacing: 0
   m_wordSpacing: 0
@@ -1058,7 +1058,7 @@ Transform:
   m_GameObject: {fileID: 519420028}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -9.66181, y: 0.089999914, z: -5}
+  m_LocalPosition: {x: -9.665419, y: 0.089999914, z: -5}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -1249,7 +1249,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &671650915
 RectTransform:
   m_ObjectHideFlags: 0
@@ -1748,8 +1748,8 @@ MonoBehaviour:
   m_fontSizeMin: 18
   m_fontSizeMax: 72
   m_fontStyle: 0
-  m_HorizontalAlignment: 1
-  m_VerticalAlignment: 256
+  m_HorizontalAlignment: 2
+  m_VerticalAlignment: 512
   m_textAlignment: 65535
   m_characterSpacing: 0
   m_wordSpacing: 0
@@ -2160,6 +2160,8 @@ MonoBehaviour:
   mainCamera: {fileID: 4182495227358894926}
   shakeDuration: 0.5
   shakeIntensity: 2
+  uiShakeIntensity: 20
+  uiShakeDuration: 0.5
 --- !u!4 &1764827876
 Transform:
   m_ObjectHideFlags: 0
@@ -2612,7 +2614,7 @@ Transform:
   m_GameObject: {fileID: 2963929955314919783}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -9.66181, y: 0.089999914, z: -5}
+  m_LocalPosition: {x: -9.665419, y: 0.089999914, z: -5}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -2925,7 +2927,7 @@ MonoBehaviour:
   type: 1
   hintMessage: Mareridt
   doorQuestion: I Don't Know
-  doorPassword: Nightmare
+  doorPassword: MaiBok
   nextLevelIndex: 1
 --- !u!114 &3707843054429208971
 MonoBehaviour:
@@ -3157,6 +3159,8 @@ MonoBehaviour:
   fadeImage: {fileID: 5386200426723693473}
   fadeDuration: 0.75
   afterFadeOutDelay: 0.5
+  horrorMode: 1
+  flickerIntensity: 0.3
 --- !u!60 &6385093088128605706 stripped
 PolygonCollider2D:
   m_CorrespondingSourceObject: {fileID: 5072363017970293282, guid: 893a85952247e8f4d8a366bfc44442a0, type: 3}

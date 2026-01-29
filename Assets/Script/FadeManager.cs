@@ -7,8 +7,12 @@ public class FadeManager : MonoBehaviour
     public static FadeManager Instance;
 
     public Image fadeImage;
-    public float fadeDuration = 0.3f;
-    public float afterFadeOutDelay = 0.5f;
+    public float fadeDuration = 1.5f;// ระยะเวลาในการ fade
+    public float afterFadeOutDelay = 1.0f;// หน่วงหลัง fade out
+
+    [Header("Horror Mode")]
+    public bool horrorMode = true;
+    [Range(0f, 1f)] public float flickerIntensity = 0.3f;
 
     Coroutine fadeRoutine;
 
@@ -72,8 +76,20 @@ public class FadeManager : MonoBehaviour
         while (t < fadeDuration)
         {
             t += Time.unscaledDeltaTime;
-            float a = Mathf.Lerp(from, to, t / fadeDuration);
-            fadeImage.color = new Color(c.r, c.g, c.b, a);
+            float progress = t / fadeDuration;
+            float currentAlpha = Mathf.SmoothStep(from, to, progress);
+
+            if (horrorMode)
+            {
+                float noise = Random.Range(-flickerIntensity, flickerIntensity);
+
+                float dampener = 1.0f - Mathf.Abs(0.5f - progress) - 2f;
+                noise *= dampener;
+
+                currentAlpha += noise;
+            }
+
+            fadeImage.color = new Color(c.r, c.g, c.b, Mathf.Clamp01(currentAlpha));
             yield return null;
         }
 

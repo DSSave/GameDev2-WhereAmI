@@ -18,6 +18,10 @@ public class InteractionSystem : MonoBehaviour
     public float shakeDuration = 0.5f; //ระยะเวลาสั่น
     public float shakeIntensity = 2.0f; //ความแรงการสั่น
 
+    [Space(10)]
+    public float uiShakeIntensity = 10.0f; //ความแรงการสั่น UI
+    public float uiShakeDuration = 0.5f; //ระยะเวลาสั่น UI
+
     private bool isPlayerNearbyHint = false;
     private bool isPlayerNearbyDoor = false;
     private bool hasSeenHint = false; //เช็คว่าชนครั้งแรกไหม
@@ -156,8 +160,32 @@ public class InteractionSystem : MonoBehaviour
             Debug.Log("Password Incorrect!");
             StartCoroutine(ShakeCamera());
             passwordInput.text = ""; //เคลียร์ช่องกรอก
+            StartCoroutine(ShakeUI(passwordPanel.GetComponent<RectTransform>()));
+
             passwordInput.ActivateInputField(); //โฟกัสช่องกรอก
         }
+    }
+
+    IEnumerator ShakeUI(RectTransform targetUI)
+    {
+        if (targetUI == null) yield break;
+
+        Vector3 originalPos = targetUI.anchoredPosition; // จำตำแหน่งเดิมไว้
+        float elapsed = 0f;
+
+        while (elapsed < uiShakeDuration)
+        {
+            // สุ่มตำแหน่ง X, Y เล็กน้อย
+            float x = Random.Range(-1f, 1f) * uiShakeIntensity;
+            float y = Random.Range(-1f, 1f) * uiShakeIntensity;
+
+            targetUI.anchoredPosition = originalPos + new Vector3(x, y, 0);
+
+            elapsed += Time.deltaTime;
+            yield return null; // รอเฟรมถัดไป
+        }
+
+        targetUI.anchoredPosition = originalPos;
     }
 
     // ปิด UI ทั้งหมด

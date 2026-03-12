@@ -1,0 +1,3172 @@
+fileFormatVersion: 2
+guid: bb11f26cfc27e574e9d89fc0e4644488
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3765982352378231008
+    second: Breakdown_0
+  - first:
+      213: -2114756738799428985
+    second: Breakdown_1
+  - first:
+      213: -7674806658036918169
+    second: Breakdown_2
+  - first:
+      213: 9093301597188344528
+    second: Breakdown_3
+  - first:
+      213: -5102001592242968702
+    second: Breakdown_4
+  - first:
+      213: -4617570365266441705
+    second: Breakdown_5
+  - first:
+      213: -7897603716471261924
+    second: Breakdown_6
+  - first:
+      213: 2956650957148158857
+    second: Breakdown_7
+  - first:
+      213: -3236210275690909041
+    second: Breakdown_8
+  - first:
+      213: -8346798150381792460
+    second: Breakdown_9
+  - first:
+      213: 2582482139022289722
+    second: Breakdown_10
+  - first:
+      213: 616885828610695956
+    second: Breakdown_11
+  - first:
+      213: -3229784669736224216
+    second: Breakdown_12
+  - first:
+      213: 6301600232395219537
+    second: Breakdown_13
+  - first:
+      213: 1692539449196616022
+    second: Breakdown_14
+  - first:
+      213: 5102023295740490782
+    second: Breakdown_15
+  - first:
+      213: 6858653161184269736
+    second: Breakdown_16
+  - first:
+      213: 8052084444159985492
+    second: Breakdown_17
+  - first:
+      213: -5203652424278090642
+    second: Breakdown_18
+  - first:
+      213: 65720631670378006
+    second: Breakdown_19
+  - first:
+      213: -6514992030452155930
+    second: Breakdown_20
+  - first:
+      213: 3382277869233496616
+    second: Breakdown_21
+  - first:
+      213: 3343506908880458851
+    second: Breakdown_22
+  - first:
+      213: 253178357817596222
+    second: Breakdown_23
+  - first:
+      213: -4942279323479173080
+    second: Breakdown_24
+  - first:
+      213: -7840397933928443648
+    second: Breakdown_25
+  - first:
+      213: -6994966665513112469
+    second: Breakdown_26
+  - first:
+      213: -8863877651019764332
+    second: Breakdown_27
+  - first:
+      213: -463582391076118671
+    second: Breakdown_28
+  - first:
+      213: 8018264280353258186
+    second: Breakdown_29
+  - first:
+      213: -6351421003436421834
+    second: Breakdown_30
+  - first:
+      213: 8491598811408086452
+    second: Breakdown_31
+  - first:
+      213: -7998623126474506308
+    second: Breakdown_32
+  - first:
+      213: -934435164587714951
+    second: Breakdown_33
+  - first:
+      213: 7734536871566994343
+    second: Breakdown_34
+  - first:
+      213: -482620524891753373
+    second: Breakdown_35
+  - first:
+      213: 3154147985734440575
+    second: Breakdown_36
+  - first:
+      213: 964790126685035555
+    second: Breakdown_37
+  - first:
+      213: 1037398271930087869
+    second: Breakdown_38
+  - first:
+      213: -6972479039838343995
+    second: Breakdown_39
+  - first:
+      213: 5634198914860506096
+    second: Breakdown_40
+  - first:
+      213: 7433504352921404484
+    second: Breakdown_41
+  - first:
+      213: 4309316617117583601
+    second: Breakdown_42
+  - first:
+      213: 8232025138129206680
+    second: Breakdown_43
+  - first:
+      213: -8137046620418944071
+    second: Breakdown_44
+  - first:
+      213: -957340526438782698
+    second: Breakdown_45
+  - first:
+      213: -384225437385745043
+    second: Breakdown_46
+  - first:
+      213: -584380307726254293
+    second: Breakdown_47
+  - first:
+      213: 8051220114303186962
+    second: Breakdown_48
+  - first:
+      213: 2241843058295067917
+    second: Breakdown_49
+  - first:
+      213: 995176501888395163
+    second: Breakdown_50
+  - first:
+      213: -1253516868417364614
+    second: Breakdown_51
+  - first:
+      213: -3721119177036251735
+    second: Breakdown_52
+  - first:
+      213: -7295426604688884992
+    second: Breakdown_53
+  - first:
+      213: 9007973931619964185
+    second: Breakdown_54
+  - first:
+      213: -6512416647952682500
+    second: Breakdown_55
+  - first:
+      213: -200838296637183310
+    second: Breakdown_56
+  - first:
+      213: -3509145667929431060
+    second: Breakdown_57
+  - first:
+      213: 2264410446970969284
+    second: Breakdown_58
+  - first:
+      213: -7682783336787162946
+    second: Breakdown_59
+  - first:
+      213: 4254567090648486719
+    second: Breakdown_60
+  - first:
+      213: -5207564395193770072
+    second: Breakdown_61
+  - first:
+      213: -9008383040316978799
+    second: Breakdown_62
+  - first:
+      213: 2354066224689093582
+    second: Breakdown_63
+  - first:
+      213: 1526684924631182114
+    second: Breakdown_64
+  - first:
+      213: -3180832515982119738
+    second: Breakdown_65
+  - first:
+      213: -7564902827005110224
+    second: Breakdown_66
+  - first:
+      213: 1911120062905638237
+    second: Breakdown_67
+  - first:
+      213: 6933198841122583896
+    second: Breakdown_68
+  - first:
+      213: -5253500903194565522
+    second: Breakdown_69
+  - first:
+      213: 6922105790533196611
+    second: Breakdown_70
+  - first:
+      213: 6059739291341414586
+    second: Breakdown_71
+  - first:
+      213: 7719590349874519038
+    second: Breakdown_72
+  - first:
+      213: -7104208025087720841
+    second: Breakdown_73
+  - first:
+      213: 6963137249036418798
+    second: Breakdown_74
+  - first:
+      213: -404251544660501132
+    second: Breakdown_75
+  - first:
+      213: 929421156233672322
+    second: Breakdown_76
+  - first:
+      213: 6717726296599996904
+    second: Breakdown_77
+  - first:
+      213: -3129866975141114898
+    second: Breakdown_78
+  - first:
+      213: 4057542382349761687
+    second: Breakdown_79
+  - first:
+      213: 6861563932200606014
+    second: Breakdown_80
+  - first:
+      213: -7188969904342599251
+    second: Breakdown_81
+  - first:
+      213: -7833965372304490496
+    second: Breakdown_82
+  - first:
+      213: -4664574800500547562
+    second: Breakdown_83
+  - first:
+      213: -5974100531262450249
+    second: Breakdown_84
+  - first:
+      213: 1182420726066324641
+    second: Breakdown_85
+  - first:
+      213: 1233293299075864822
+    second: Breakdown_86
+  - first:
+      213: 3062836304879379995
+    second: Breakdown_87
+  - first:
+      213: 8867112645668616200
+    second: Breakdown_88
+  - first:
+      213: 8547903124558679461
+    second: Breakdown_89
+  - first:
+      213: 7273995937962753970
+    second: Breakdown_90
+  - first:
+      213: 4880382760979634191
+    second: Breakdown_91
+  - first:
+      213: -4132185222675169294
+    second: Breakdown_92
+  - first:
+      213: 1761782735174614569
+    second: Breakdown_93
+  - first:
+      213: 8626417221250663214
+    second: Breakdown_94
+  - first:
+      213: 7042293137627285369
+    second: Breakdown_95
+  - first:
+      213: -7251717767514749601
+    second: Breakdown_96
+  - first:
+      213: 468740250470234179
+    second: Breakdown_97
+  - first:
+      213: -9099079206561663396
+    second: Breakdown_98
+  - first:
+      213: -8896239002782996274
+    second: Breakdown_99
+  - first:
+      213: -7731291265683467037
+    second: Breakdown_100
+  - first:
+      213: -5440886990779226646
+    second: Breakdown_101
+  - first:
+      213: 4103383130347452566
+    second: Breakdown_102
+  - first:
+      213: -2115526085673398311
+    second: Breakdown_103
+  - first:
+      213: -5127624300866960697
+    second: Breakdown_104
+  - first:
+      213: 4204901756408944093
+    second: Breakdown_105
+  - first:
+      213: 4446661005581574757
+    second: Breakdown_106
+  - first:
+      213: -3494257854700695879
+    second: Breakdown_107
+  - first:
+      213: -3425799786790183970
+    second: Breakdown_108
+  - first:
+      213: 7109621231208743692
+    second: Breakdown_109
+  - first:
+      213: -2575865151097716599
+    second: Breakdown_110
+  - first:
+      213: -6094391670341757891
+    second: Breakdown_111
+  - first:
+      213: 1675838385460911746
+    second: Breakdown_112
+  - first:
+      213: -8824070570198760892
+    second: Breakdown_113
+  - first:
+      213: 3477277076716850888
+    second: Breakdown_114
+  - first:
+      213: 8394885020583393257
+    second: Breakdown_115
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Breakdown_0
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 511
+        width: 34
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e8f4e71ff4734430800000000000000
+      internalID: 3765982352378231008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Breakdown_1
+      rect:
+        serializedVersion: 2
+        x: 231
+        y: 511
+        width: 26
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78a1f7553ffd6a2e0800000000000000
+      internalID: -2114756738799428985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Breakdown_2
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 511
+        width: 34
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76818e3e10c9d7590800000000000000
+      internalID: -7674806658036918169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Breakdown_3
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 511
+        width: 34
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0da47efcf95e13e70800000000000000
+      internalID: 9093301597188344528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Breakdown_4
+      rect:
+        serializedVersion: 2
+        x: 343
+        y: 511
+        width: 26
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28761ea559c0239b0800000000000000
+      internalID: -5102001592242968702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Breakdown_5
+      rect:
+        serializedVersion: 2
+        x: 391
+        y: 511
+        width: 26
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71a4cecb7381befb0800000000000000
+      internalID: -4617570365266441705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Breakdown_6
+      rect:
+        serializedVersion: 2
+        x: 423
+        y: 511
+        width: 26
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c15fcee5343166290800000000000000
+      internalID: -7897603716471261924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Breakdown_7
+      rect:
+        serializedVersion: 2
+        x: 471
+        y: 511
+        width: 26
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98b72a96162280920800000000000000
+      internalID: 2956650957148158857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Breakdown_8
+      rect:
+        serializedVersion: 2
+        x: 503
+        y: 511
+        width: 26
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8279f286eba613d0800000000000000
+      internalID: -3236210275690909041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Breakdown_9
+      rect:
+        serializedVersion: 2
+        x: 535
+        y: 511
+        width: 26
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4331b923e473a2c80800000000000000
+      internalID: -8346798150381792460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Breakdown_10
+      rect:
+        serializedVersion: 2
+        x: 567
+        y: 511
+        width: 26
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3be637a2d1d6d320800000000000000
+      internalID: 2582482139022289722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Breakdown_11
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 455
+        width: 34
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4132059846e9f8800800000000000000
+      internalID: 616885828610695956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Breakdown_12
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 455
+        width: 26
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82abe5b74ff7d23d0800000000000000
+      internalID: -3229784669736224216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Breakdown_13
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 455
+        width: 26
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 152af682608c37750800000000000000
+      internalID: 6301600232395219537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Breakdown_14
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 455
+        width: 26
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65913bd59ab1d7710800000000000000
+      internalID: 1692539449196616022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Breakdown_15
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 455
+        width: 34
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e143162e7270ec640800000000000000
+      internalID: 5102023295740490782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Breakdown_16
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 455
+        width: 26
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a59ffd16b4de2f50800000000000000
+      internalID: 6858653161184269736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Breakdown_17
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 455
+        width: 34
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 457ca93e320cebf60800000000000000
+      internalID: 8052084444159985492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Breakdown_18
+      rect:
+        serializedVersion: 2
+        x: 367
+        y: 455
+        width: 26
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6cdd44b0b9e8c7b0800000000000000
+      internalID: -5203652424278090642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Breakdown_19
+      rect:
+        serializedVersion: 2
+        x: 399
+        y: 455
+        width: 34
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61e8029f09c79e000800000000000000
+      internalID: 65720631670378006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Breakdown_20
+      rect:
+        serializedVersion: 2
+        x: 439
+        y: 455
+        width: 26
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e9f56624491695a0800000000000000
+      internalID: -6514992030452155930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Breakdown_21
+      rect:
+        serializedVersion: 2
+        x: 471
+        y: 455
+        width: 34
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 822e35f4dc340fe20800000000000000
+      internalID: 3382277869233496616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Breakdown_22
+      rect:
+        serializedVersion: 2
+        x: 511
+        y: 455
+        width: 26
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36452e7a1d5866e20800000000000000
+      internalID: 3343506908880458851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Breakdown_23
+      rect:
+        serializedVersion: 2
+        x: 543
+        y: 455
+        width: 26
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e39d8820068738300800000000000000
+      internalID: 253178357817596222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Breakdown_24
+      rect:
+        serializedVersion: 2
+        x: 591
+        y: 455
+        width: 26
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 828144ff32f796bb0800000000000000
+      internalID: -4942279323479173080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Breakdown_25
+      rect:
+        serializedVersion: 2
+        x: 623
+        y: 455
+        width: 42
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0011d7a8e9f413390800000000000000
+      internalID: -7840397933928443648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Breakdown_26
+      rect:
+        serializedVersion: 2
+        x: 671
+        y: 455
+        width: 26
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6c646ee0e2ecee90800000000000000
+      internalID: -6994966665513112469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Breakdown_27
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 399
+        width: 26
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49d617e3d3e2df480800000000000000
+      internalID: -8863877651019764332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Breakdown_28
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 399
+        width: 34
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17f18cf75460199f0800000000000000
+      internalID: -463582391076118671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Breakdown_29
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 391
+        width: 34
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acab8a161e8964f60800000000000000
+      internalID: 8018264280353258186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Breakdown_30
+      rect:
+        serializedVersion: 2
+        x: 391
+        y: 399
+        width: 26
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63d8737af383bd7a0800000000000000
+      internalID: -6351421003436421834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Breakdown_31
+      rect:
+        serializedVersion: 2
+        x: 423
+        y: 399
+        width: 26
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b5bb19e02838d570800000000000000
+      internalID: 8491598811408086452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Breakdown_32
+      rect:
+        serializedVersion: 2
+        x: 455
+        y: 399
+        width: 34
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbf334e15ae2ff090800000000000000
+      internalID: -7998623126474506308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Breakdown_33
+      rect:
+        serializedVersion: 2
+        x: 495
+        y: 399
+        width: 26
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9769d1d2b283803f0800000000000000
+      internalID: -934435164587714951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Breakdown_34
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 343
+        width: 34
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ab69eb2e48965b60800000000000000
+      internalID: 7734536871566994343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Breakdown_35
+      rect:
+        serializedVersion: 2
+        x: 183
+        y: 343
+        width: 26
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 364b38c80336d49f0800000000000000
+      internalID: -482620524891753373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Breakdown_36
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 343
+        width: 34
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7617b2b1e8c5cb20800000000000000
+      internalID: 3154147985734440575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Breakdown_37
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 343
+        width: 34
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32c9ddf228f936d00800000000000000
+      internalID: 964790126685035555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Breakdown_38
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 343
+        width: 26
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db93ff06b34956e00800000000000000
+      internalID: 1037398271930087869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Breakdown_39
+      rect:
+        serializedVersion: 2
+        x: 343
+        y: 343
+        width: 26
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cc249a4147cc3f90800000000000000
+      internalID: -6972479039838343995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Breakdown_40
+      rect:
+        serializedVersion: 2
+        x: 375
+        y: 343
+        width: 26
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fbd622df02b03e40800000000000000
+      internalID: 5634198914860506096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Breakdown_41
+      rect:
+        serializedVersion: 2
+        x: 423
+        y: 343
+        width: 26
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 444433813dc192760800000000000000
+      internalID: 7433504352921404484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Breakdown_42
+      rect:
+        serializedVersion: 2
+        x: 455
+        y: 343
+        width: 26
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f84bfba1a4cdcb30800000000000000
+      internalID: 4309316617117583601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Breakdown_43
+      rect:
+        serializedVersion: 2
+        x: 487
+        y: 343
+        width: 34
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89df64c7f370e3270800000000000000
+      internalID: 8232025138129206680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Breakdown_44
+      rect:
+        serializedVersion: 2
+        x: 527
+        y: 343
+        width: 34
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b3d22de537631f80800000000000000
+      internalID: -8137046620418944071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Breakdown_45
+      rect:
+        serializedVersion: 2
+        x: 567
+        y: 343
+        width: 26
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 619e7880dd7d6b2f0800000000000000
+      internalID: -957340526438782698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Breakdown_46
+      rect:
+        serializedVersion: 2
+        x: 599
+        y: 343
+        width: 34
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6d14fa1005faaaf0800000000000000
+      internalID: -384225437385745043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Breakdown_47
+      rect:
+        serializedVersion: 2
+        x: 639
+        y: 343
+        width: 34
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2f3e30d43dd3e7f0800000000000000
+      internalID: -584380307726254293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Breakdown_48
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 287
+        width: 26
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2187589690eabbf60800000000000000
+      internalID: 8051220114303186962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Breakdown_49
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 287
+        width: 26
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d055adb3260ac1f10800000000000000
+      internalID: 2241843058295067917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Breakdown_50
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 287
+        width: 34
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b97afdb71c39fcd00800000000000000
+      internalID: 995176501888395163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Breakdown_51
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 287
+        width: 26
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7dd502bc0d9a9ee0800000000000000
+      internalID: -1253516868417364614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Breakdown_52
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 287
+        width: 26
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ad3cd5e2ddeb5cc0800000000000000
+      internalID: -3721119177036251735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Breakdown_53
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 287
+        width: 34
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00bb596e72071ca90800000000000000
+      internalID: -7295426604688884992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Breakdown_54
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 287
+        width: 34
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 915df248090c20d70800000000000000
+      internalID: 9007973931619964185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Breakdown_55
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 287
+        width: 26
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf1b07d109f3f95a0800000000000000
+      internalID: -6512416647952682500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Breakdown_56
+      rect:
+        serializedVersion: 2
+        x: 383
+        y: 287
+        width: 26
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ba65af12aa763df0800000000000000
+      internalID: -200838296637183310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Breakdown_57
+      rect:
+        serializedVersion: 2
+        x: 415
+        y: 287
+        width: 34
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce327f57b920d4fc0800000000000000
+      internalID: -3509145667929431060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Breakdown_58
+      rect:
+        serializedVersion: 2
+        x: 455
+        y: 287
+        width: 34
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cc536ddd4dcc6f10800000000000000
+      internalID: 2264410446970969284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Breakdown_59
+      rect:
+        serializedVersion: 2
+        x: 495
+        y: 287
+        width: 26
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb8c284a245416590800000000000000
+      internalID: -7682783336787162946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Breakdown_60
+      rect:
+        serializedVersion: 2
+        x: 527
+        y: 287
+        width: 26
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f339b2f2a324b0b30800000000000000
+      internalID: 4254567090648486719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Breakdown_61
+      rect:
+        serializedVersion: 2
+        x: 559
+        y: 287
+        width: 34
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8afd08ff5c30bb7b0800000000000000
+      internalID: -5207564395193770072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Breakdown_62
+      rect:
+        serializedVersion: 2
+        x: 599
+        y: 287
+        width: 26
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 199c0417a5bcbf280800000000000000
+      internalID: -9008383040316978799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Breakdown_63
+      rect:
+        serializedVersion: 2
+        x: 631
+        y: 287
+        width: 26
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecb965c42c25ba020800000000000000
+      internalID: 2354066224689093582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Breakdown_64
+      rect:
+        serializedVersion: 2
+        x: 663
+        y: 287
+        width: 26
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22be598a9dfdf2510800000000000000
+      internalID: 1526684924631182114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Breakdown_65
+      rect:
+        serializedVersion: 2
+        x: 695
+        y: 287
+        width: 34
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ccafd2fda96bd3d0800000000000000
+      internalID: -3180832515982119738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Breakdown_66
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 231
+        width: 26
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 038130c95f0140790800000000000000
+      internalID: -7564902827005110224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Breakdown_67
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 231
+        width: 34
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5ddc985299a58a10800000000000000
+      internalID: 1911120062905638237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Breakdown_68
+      rect:
+        serializedVersion: 2
+        x: 183
+        y: 231
+        width: 34
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 855f242cc9ba73060800000000000000
+      internalID: 6933198841122583896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Breakdown_69
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 231
+        width: 26
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e64e4e543c0d717b0800000000000000
+      internalID: -5253500903194565522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Breakdown_70
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 231
+        width: 26
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34bd766aa82401060800000000000000
+      internalID: 6922105790533196611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Breakdown_71
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 231
+        width: 26
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab0e1e397c4881450800000000000000
+      internalID: 6059739291341414586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Breakdown_72
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 231
+        width: 34
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efbddc7e58e712b60800000000000000
+      internalID: 7719590349874519038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Breakdown_73
+      rect:
+        serializedVersion: 2
+        x: 391
+        y: 231
+        width: 34
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 772ca2ed078c86d90800000000000000
+      internalID: -7104208025087720841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Breakdown_74
+      rect:
+        serializedVersion: 2
+        x: 431
+        y: 231
+        width: 42
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eee3b1b8f6802a060800000000000000
+      internalID: 6963137249036418798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Breakdown_75
+      rect:
+        serializedVersion: 2
+        x: 479
+        y: 231
+        width: 26
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47d9b98ac5fc36af0800000000000000
+      internalID: -404251544660501132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Breakdown_76
+      rect:
+        serializedVersion: 2
+        x: 511
+        y: 231
+        width: 34
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2867a080e97f5ec00800000000000000
+      internalID: 929421156233672322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Breakdown_77
+      rect:
+        serializedVersion: 2
+        x: 551
+        y: 231
+        width: 34
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e9a42789782a3d50800000000000000
+      internalID: 6717726296599996904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Breakdown_78
+      rect:
+        serializedVersion: 2
+        x: 591
+        y: 231
+        width: 26
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eebcc70a19a7094d0800000000000000
+      internalID: -3129866975141114898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Breakdown_79
+      rect:
+        serializedVersion: 2
+        x: 623
+        y: 231
+        width: 26
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79cbc098c494f4830800000000000000
+      internalID: 4057542382349761687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Breakdown_80
+      rect:
+        serializedVersion: 2
+        x: 655
+        y: 231
+        width: 34
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e39137eca0c293f50800000000000000
+      internalID: 6861563932200606014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Breakdown_81
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 175
+        width: 34
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da97fa6f5f5ab3c90800000000000000
+      internalID: -7188969904342599251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Breakdown_82
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 175
+        width: 26
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0008411000a284390800000000000000
+      internalID: -7833965372304490496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Breakdown_83
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 175
+        width: 26
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6102de3dee9144fb0800000000000000
+      internalID: -4664574800500547562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Breakdown_84
+      rect:
+        serializedVersion: 2
+        x: 367
+        y: 175
+        width: 26
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b511ad083bb71da0800000000000000
+      internalID: -5974100531262450249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Breakdown_85
+      rect:
+        serializedVersion: 2
+        x: 399
+        y: 175
+        width: 26
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a42e38b26dc86010800000000000000
+      internalID: 1182420726066324641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Breakdown_86
+      rect:
+        serializedVersion: 2
+        x: 447
+        y: 175
+        width: 26
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f85943a8b98d1110800000000000000
+      internalID: 1233293299075864822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Breakdown_87
+      rect:
+        serializedVersion: 2
+        x: 479
+        y: 175
+        width: 34
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1661854461618a20800000000000000
+      internalID: 3062836304879379995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Breakdown_88
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 119
+        width: 26
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 808b374a8ff4e0b70800000000000000
+      internalID: 8867112645668616200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Breakdown_89
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 119
+        width: 34
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ad85c16a9040a670800000000000000
+      internalID: 8547903124558679461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Breakdown_90
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 119
+        width: 34
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bf77eb24cc62f460800000000000000
+      internalID: 7273995937962753970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Breakdown_91
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 119
+        width: 26
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f089124834a9ab340800000000000000
+      internalID: 4880382760979634191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Breakdown_92
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 119
+        width: 26
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fff358ee6787a6c0800000000000000
+      internalID: -4132185222675169294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Breakdown_93
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 119
+        width: 26
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92ebf75301c137810800000000000000
+      internalID: 1761782735174614569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Breakdown_94
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 119
+        width: 34
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2345fc02c037b770800000000000000
+      internalID: 8626417221250663214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Breakdown_95
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 119
+        width: 34
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97702780c404bb160800000000000000
+      internalID: 7042293137627285369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Breakdown_96
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 119
+        width: 42
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5505e79c19bc5b90800000000000000
+      internalID: -7251717767514749601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Breakdown_97
+      rect:
+        serializedVersion: 2
+        x: 375
+        y: 119
+        width: 26
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 348b43936cc418600800000000000000
+      internalID: 468740250470234179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Breakdown_98
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 119
+        width: 34
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c56bfbdaba399b180800000000000000
+      internalID: -9099079206561663396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Breakdown_99
+      rect:
+        serializedVersion: 2
+        x: 447
+        y: 119
+        width: 34
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec8e422e2c53a8480800000000000000
+      internalID: -8896239002782996274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Breakdown_100
+      rect:
+        serializedVersion: 2
+        x: 487
+        y: 119
+        width: 26
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e45bd55e8fe4b490800000000000000
+      internalID: -7731291265683467037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Breakdown_101
+      rect:
+        serializedVersion: 2
+        x: 519
+        y: 119
+        width: 26
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae56f83eb161e74b0800000000000000
+      internalID: -5440886990779226646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Breakdown_102
+      rect:
+        serializedVersion: 2
+        x: 551
+        y: 119
+        width: 34
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 698b0b5673522f830800000000000000
+      internalID: 4103383130347452566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Breakdown_103
+      rect:
+        serializedVersion: 2
+        x: 599
+        y: 119
+        width: 34
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9df4d5ecb3424a2e0800000000000000
+      internalID: -2115526085673398311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Breakdown_104
+      rect:
+        serializedVersion: 2
+        x: 639
+        y: 119
+        width: 26
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c20a2d9dd407d8b0800000000000000
+      internalID: -5127624300866960697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Breakdown_105
+      rect:
+        serializedVersion: 2
+        x: 671
+        y: 119
+        width: 26
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd5db227edfca5a30800000000000000
+      internalID: 4204901756408944093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Breakdown_106
+      rect:
+        serializedVersion: 2
+        x: 703
+        y: 119
+        width: 34
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 562654a00a6b5bd30800000000000000
+      internalID: 4446661005581574757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Breakdown_107
+      rect:
+        serializedVersion: 2
+        x: 743
+        y: 119
+        width: 34
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9be42f89ef6e18fc0800000000000000
+      internalID: -3494257854700695879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Breakdown_108
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 63
+        width: 34
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edb13cc9e3d1570d0800000000000000
+      internalID: -3425799786790183970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Breakdown_109
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 63
+        width: 26
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c03c5c567d27aa260800000000000000
+      internalID: 7109621231208743692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Breakdown_110
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 63
+        width: 26
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9804387ea40b04cd0800000000000000
+      internalID: -2575865151097716599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Breakdown_111
+      rect:
+        serializedVersion: 2
+        x: 367
+        y: 63
+        width: 26
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d341e27b01f5c6ba0800000000000000
+      internalID: -6094391670341757891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Breakdown_112
+      rect:
+        serializedVersion: 2
+        x: 399
+        y: 63
+        width: 26
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28e9c52f126c14710800000000000000
+      internalID: 1675838385460911746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Breakdown_113
+      rect:
+        serializedVersion: 2
+        x: 447
+        y: 63
+        width: 26
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 442035e719a9a8580800000000000000
+      internalID: -8824070570198760892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Breakdown_114
+      rect:
+        serializedVersion: 2
+        x: 479
+        y: 63
+        width: 26
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ce015fe315c14030800000000000000
+      internalID: 3477277076716850888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Breakdown_115
+      rect:
+        serializedVersion: 2
+        x: 511
+        y: 63
+        width: 26
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e7fe1eb27f908470800000000000000
+      internalID: 8394885020583393257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Breakdown_0: 3765982352378231008
+      Breakdown_1: -2114756738799428985
+      Breakdown_10: 2582482139022289722
+      Breakdown_100: -7731291265683467037
+      Breakdown_101: -5440886990779226646
+      Breakdown_102: 4103383130347452566
+      Breakdown_103: -2115526085673398311
+      Breakdown_104: -5127624300866960697
+      Breakdown_105: 4204901756408944093
+      Breakdown_106: 4446661005581574757
+      Breakdown_107: -3494257854700695879
+      Breakdown_108: -3425799786790183970
+      Breakdown_109: 7109621231208743692
+      Breakdown_11: 616885828610695956
+      Breakdown_110: -2575865151097716599
+      Breakdown_111: -6094391670341757891
+      Breakdown_112: 1675838385460911746
+      Breakdown_113: -8824070570198760892
+      Breakdown_114: 3477277076716850888
+      Breakdown_115: 8394885020583393257
+      Breakdown_12: -3229784669736224216
+      Breakdown_13: 6301600232395219537
+      Breakdown_14: 1692539449196616022
+      Breakdown_15: 5102023295740490782
+      Breakdown_16: 6858653161184269736
+      Breakdown_17: 8052084444159985492
+      Breakdown_18: -5203652424278090642
+      Breakdown_19: 65720631670378006
+      Breakdown_2: -7674806658036918169
+      Breakdown_20: -6514992030452155930
+      Breakdown_21: 3382277869233496616
+      Breakdown_22: 3343506908880458851
+      Breakdown_23: 253178357817596222
+      Breakdown_24: -4942279323479173080
+      Breakdown_25: -7840397933928443648
+      Breakdown_26: -6994966665513112469
+      Breakdown_27: -8863877651019764332
+      Breakdown_28: -463582391076118671
+      Breakdown_29: 8018264280353258186
+      Breakdown_3: 9093301597188344528
+      Breakdown_30: -6351421003436421834
+      Breakdown_31: 8491598811408086452
+      Breakdown_32: -7998623126474506308
+      Breakdown_33: -934435164587714951
+      Breakdown_34: 7734536871566994343
+      Breakdown_35: -482620524891753373
+      Breakdown_36: 3154147985734440575
+      Breakdown_37: 964790126685035555
+      Breakdown_38: 1037398271930087869
+      Breakdown_39: -6972479039838343995
+      Breakdown_4: -5102001592242968702
+      Breakdown_40: 5634198914860506096
+      Breakdown_41: 7433504352921404484
+      Breakdown_42: 4309316617117583601
+      Breakdown_43: 8232025138129206680
+      Breakdown_44: -8137046620418944071
+      Breakdown_45: -957340526438782698
+      Breakdown_46: -384225437385745043
+      Breakdown_47: -584380307726254293
+      Breakdown_48: 8051220114303186962
+      Breakdown_49: 2241843058295067917
+      Breakdown_5: -4617570365266441705
+      Breakdown_50: 995176501888395163
+      Breakdown_51: -1253516868417364614
+      Breakdown_52: -3721119177036251735
+      Breakdown_53: -7295426604688884992
+      Breakdown_54: 9007973931619964185
+      Breakdown_55: -6512416647952682500
+      Breakdown_56: -200838296637183310
+      Breakdown_57: -3509145667929431060
+      Breakdown_58: 2264410446970969284
+      Breakdown_59: -7682783336787162946
+      Breakdown_6: -7897603716471261924
+      Breakdown_60: 4254567090648486719
+      Breakdown_61: -5207564395193770072
+      Breakdown_62: -9008383040316978799
+      Breakdown_63: 2354066224689093582
+      Breakdown_64: 1526684924631182114
+      Breakdown_65: -3180832515982119738
+      Breakdown_66: -7564902827005110224
+      Breakdown_67: 1911120062905638237
+      Breakdown_68: 6933198841122583896
+      Breakdown_69: -5253500903194565522
+      Breakdown_7: 2956650957148158857
+      Breakdown_70: 6922105790533196611
+      Breakdown_71: 6059739291341414586
+      Breakdown_72: 7719590349874519038
+      Breakdown_73: -7104208025087720841
+      Breakdown_74: 6963137249036418798
+      Breakdown_75: -404251544660501132
+      Breakdown_76: 929421156233672322
+      Breakdown_77: 6717726296599996904
+      Breakdown_78: -3129866975141114898
+      Breakdown_79: 4057542382349761687
+      Breakdown_8: -3236210275690909041
+      Breakdown_80: 6861563932200606014
+      Breakdown_81: -7188969904342599251
+      Breakdown_82: -7833965372304490496
+      Breakdown_83: -4664574800500547562
+      Breakdown_84: -5974100531262450249
+      Breakdown_85: 1182420726066324641
+      Breakdown_86: 1233293299075864822
+      Breakdown_87: 3062836304879379995
+      Breakdown_88: 8867112645668616200
+      Breakdown_89: 8547903124558679461
+      Breakdown_9: -8346798150381792460
+      Breakdown_90: 7273995937962753970
+      Breakdown_91: 4880382760979634191
+      Breakdown_92: -4132185222675169294
+      Breakdown_93: 1761782735174614569
+      Breakdown_94: 8626417221250663214
+      Breakdown_95: 7042293137627285369
+      Breakdown_96: -7251717767514749601
+      Breakdown_97: 468740250470234179
+      Breakdown_98: -9099079206561663396
+      Breakdown_99: -8896239002782996274
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

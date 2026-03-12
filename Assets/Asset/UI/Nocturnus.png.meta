@@ -1,0 +1,1742 @@
+fileFormatVersion: 2
+guid: cac65372ac0bfb44480c78bc68a1d838
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5925746068282287237
+    second: Nocturnus_0
+  - first:
+      213: 724179552000102144
+    second: Nocturnus_1
+  - first:
+      213: 5045437218449920021
+    second: Nocturnus_2
+  - first:
+      213: 1568247536366191910
+    second: Nocturnus_3
+  - first:
+      213: 7242855915409849571
+    second: Nocturnus_4
+  - first:
+      213: 1229208760924628885
+    second: Nocturnus_5
+  - first:
+      213: -509166827784265193
+    second: Nocturnus_6
+  - first:
+      213: 2439483537836704780
+    second: Nocturnus_7
+  - first:
+      213: 68816628152809275
+    second: Nocturnus_8
+  - first:
+      213: -1889755399285228307
+    second: Nocturnus_9
+  - first:
+      213: -3302409105396693347
+    second: Nocturnus_10
+  - first:
+      213: -8412118228877077125
+    second: Nocturnus_11
+  - first:
+      213: -5150503303953646005
+    second: Nocturnus_12
+  - first:
+      213: -2340357436471936755
+    second: Nocturnus_13
+  - first:
+      213: 4729989776379760165
+    second: Nocturnus_14
+  - first:
+      213: 546381258838212070
+    second: Nocturnus_15
+  - first:
+      213: 7774465257136306291
+    second: Nocturnus_16
+  - first:
+      213: 3628336259641891184
+    second: Nocturnus_17
+  - first:
+      213: -3231783204577244787
+    second: Nocturnus_18
+  - first:
+      213: -3282501299686144344
+    second: Nocturnus_19
+  - first:
+      213: -471976803877573601
+    second: Nocturnus_20
+  - first:
+      213: -1770164174504624555
+    second: Nocturnus_21
+  - first:
+      213: -618112551824881058
+    second: Nocturnus_22
+  - first:
+      213: 5667184399096148510
+    second: Nocturnus_23
+  - first:
+      213: -4321428543842723708
+    second: Nocturnus_24
+  - first:
+      213: 7300194027721010522
+    second: Nocturnus_25
+  - first:
+      213: 7039146811150073567
+    second: Nocturnus_26
+  - first:
+      213: 4155005095445971583
+    second: Nocturnus_27
+  - first:
+      213: -8149376059255189314
+    second: Nocturnus_28
+  - first:
+      213: 8230514216658798641
+    second: Nocturnus_29
+  - first:
+      213: 108380161741797186
+    second: Nocturnus_30
+  - first:
+      213: 3452071733192163467
+    second: Nocturnus_31
+  - first:
+      213: -945039960942832564
+    second: Nocturnus_32
+  - first:
+      213: -6081187979804482565
+    second: Nocturnus_33
+  - first:
+      213: -1096085426760288060
+    second: Nocturnus_34
+  - first:
+      213: 2956652669667853039
+    second: Nocturnus_35
+  - first:
+      213: 4433658472557728544
+    second: Nocturnus_36
+  - first:
+      213: 8088357545638698898
+    second: Nocturnus_37
+  - first:
+      213: -1075546626546575945
+    second: Nocturnus_38
+  - first:
+      213: 6866595105963453547
+    second: Nocturnus_39
+  - first:
+      213: -5601616970156622698
+    second: Nocturnus_40
+  - first:
+      213: -4966150074360517388
+    second: Nocturnus_41
+  - first:
+      213: 7181183896150704068
+    second: Nocturnus_42
+  - first:
+      213: -6963145285915247237
+    second: Nocturnus_43
+  - first:
+      213: 7972247183892750701
+    second: Nocturnus_44
+  - first:
+      213: 4533940263018630129
+    second: Nocturnus_45
+  - first:
+      213: -1587797765319204026
+    second: Nocturnus_46
+  - first:
+      213: 6915779716830404384
+    second: Nocturnus_47
+  - first:
+      213: 2311260736068230840
+    second: Nocturnus_48
+  - first:
+      213: -4094883868803259309
+    second: Nocturnus_49
+  - first:
+      213: -5841582842406266710
+    second: Nocturnus_50
+  - first:
+      213: 3452137192656961695
+    second: Nocturnus_51
+  - first:
+      213: -2575893544241728056
+    second: Nocturnus_52
+  - first:
+      213: 6535636831197185593
+    second: Nocturnus_53
+  - first:
+      213: -419494984982014262
+    second: Nocturnus_54
+  - first:
+      213: 4977865241692387959
+    second: Nocturnus_55
+  - first:
+      213: 8037925023678909711
+    second: Nocturnus_56
+  - first:
+      213: 6394823370016526822
+    second: Nocturnus_57
+  - first:
+      213: 324098899517638024
+    second: Nocturnus_58
+  - first:
+      213: -748209490493961105
+    second: Nocturnus_59
+  - first:
+      213: 8096819350504122319
+    second: Nocturnus_60
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Nocturnus_0
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 431
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7bdddac85583cda0800000000000000
+      internalID: -5925746068282287237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nocturnus_1
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 431
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00f4196377dcc0a00800000000000000
+      internalID: 724179552000102144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nocturnus_2
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 431
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5101e361b6ef40640800000000000000
+      internalID: 5045437218449920021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nocturnus_3
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 431
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6250dfc43d883c510800000000000000
+      internalID: 1568247536366191910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nocturnus_4
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 431
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ec375da41bc38460800000000000000
+      internalID: 7242855915409849571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nocturnus_5
+      rect:
+        serializedVersion: 2
+        x: 231
+        y: 431
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 597e5bdfad60f0110800000000000000
+      internalID: 1229208760924628885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nocturnus_6
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 431
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 712a182c7731fe8f0800000000000000
+      internalID: -509166827784265193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nocturnus_7
+      rect:
+        serializedVersion: 2
+        x: 343
+        y: 431
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c048b2c4a59cad120800000000000000
+      internalID: 2439483537836704780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nocturnus_8
+      rect:
+        serializedVersion: 2
+        x: 375
+        y: 431
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3730b3db5c74f000800000000000000
+      internalID: 68816628152809275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nocturnus_9
+      rect:
+        serializedVersion: 2
+        x: 423
+        y: 431
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dec3a390a7d36c5e0800000000000000
+      internalID: -1889755399285228307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nocturnus_10
+      rect:
+        serializedVersion: 2
+        x: 455
+        y: 431
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9680d16a6c7b22d0800000000000000
+      internalID: -3302409105396693347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nocturnus_11
+      rect:
+        serializedVersion: 2
+        x: 487
+        y: 431
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7591374a07224b80800000000000000
+      internalID: -8412118228877077125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nocturnus_12
+      rect:
+        serializedVersion: 2
+        x: 519
+        y: 431
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4efd59988cb588b0800000000000000
+      internalID: -5150503303953646005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nocturnus_13
+      rect:
+        serializedVersion: 2
+        x: 599
+        y: 431
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0975afaf41658fd0800000000000000
+      internalID: -2340357436471936755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nocturnus_14
+      rect:
+        serializedVersion: 2
+        x: 647
+        y: 431
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52e485c14ac44a140800000000000000
+      internalID: 4729989776379760165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nocturnus_15
+      rect:
+        serializedVersion: 2
+        x: 679
+        y: 431
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ed7bfc2cd2259700800000000000000
+      internalID: 546381258838212070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nocturnus_16
+      rect:
+        serializedVersion: 2
+        x: 711
+        y: 431
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 378b932e5f274eb60800000000000000
+      internalID: 7774465257136306291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nocturnus_17
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 335
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 079df99ba907a5230800000000000000
+      internalID: 3628336259641891184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nocturnus_18
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 335
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8989145c466623d0800000000000000
+      internalID: -3231783204577244787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nocturnus_19
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 335
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a6037995763272d0800000000000000
+      internalID: -3282501299686144344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nocturnus_20
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 335
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1c27a6f8933379f0800000000000000
+      internalID: -471976803877573601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nocturnus_21
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 335
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55e7780ef0d1f67e0800000000000000
+      internalID: -1770164174504624555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nocturnus_22
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 335
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5a8445b8e50c67f0800000000000000
+      internalID: -618112551824881058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nocturnus_23
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 335
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e12f2c85f22e5ae40800000000000000
+      internalID: 5667184399096148510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nocturnus_24
+      rect:
+        serializedVersion: 2
+        x: 399
+        y: 335
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4885502a2a33704c0800000000000000
+      internalID: -4321428543842723708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nocturnus_25
+      rect:
+        serializedVersion: 2
+        x: 431
+        y: 335
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5d2db54acf7f4560800000000000000
+      internalID: 7300194027721010522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nocturnus_26
+      rect:
+        serializedVersion: 2
+        x: 463
+        y: 335
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fde7c60dab210b160800000000000000
+      internalID: 7039146811150073567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nocturnus_27
+      rect:
+        serializedVersion: 2
+        x: 495
+        y: 335
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f72cef1ce1b89a930800000000000000
+      internalID: 4155005095445971583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nocturnus_28
+      rect:
+        serializedVersion: 2
+        x: 543
+        y: 335
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb0950fb6a997ee80800000000000000
+      internalID: -8149376059255189314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nocturnus_29
+      rect:
+        serializedVersion: 2
+        x: 575
+        y: 335
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13800caa219a83270800000000000000
+      internalID: 8230514216658798641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nocturnus_30
+      rect:
+        serializedVersion: 2
+        x: 607
+        y: 335
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 247b151de2b018100800000000000000
+      internalID: 108380161741797186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nocturnus_31
+      rect:
+        serializedVersion: 2
+        x: 639
+        y: 335
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b80061493f838ef20800000000000000
+      internalID: 3452071733192163467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nocturnus_32
+      rect:
+        serializedVersion: 2
+        x: 671
+        y: 335
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c44147d992b82e2f0800000000000000
+      internalID: -945039960942832564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nocturnus_33
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 239
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf3e06b70c74b9ba0800000000000000
+      internalID: -6081187979804482565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nocturnus_34
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 239
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c878769c1ce9c0f0800000000000000
+      internalID: -1096085426760288060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nocturnus_35
+      rect:
+        serializedVersion: 2
+        x: 231
+        y: 239
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe243c320f3280920800000000000000
+      internalID: 2956652669667853039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nocturnus_36
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 239
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0235438e3e4878d30800000000000000
+      internalID: 4433658472557728544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nocturnus_37
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 239
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29f1524755e9f3070800000000000000
+      internalID: 8088357545638698898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nocturnus_38
+      rect:
+        serializedVersion: 2
+        x: 343
+        y: 239
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b55259aa04e211f0800000000000000
+      internalID: -1075546626546575945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nocturnus_39
+      rect:
+        serializedVersion: 2
+        x: 423
+        y: 239
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6c236b3edb0b4f50800000000000000
+      internalID: 6866595105963453547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nocturnus_40
+      rect:
+        serializedVersion: 2
+        x: 455
+        y: 239
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69cb3065b0f0342b0800000000000000
+      internalID: -5601616970156622698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nocturnus_41
+      rect:
+        serializedVersion: 2
+        x: 487
+        y: 239
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fc2674b1d0b41bb0800000000000000
+      internalID: -4966150074360517388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nocturnus_42
+      rect:
+        serializedVersion: 2
+        x: 535
+        y: 239
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cf71dcb4b0b8a360800000000000000
+      internalID: 7181183896150704068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nocturnus_43
+      rect:
+        serializedVersion: 2
+        x: 567
+        y: 239
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7df5993140fd5f90800000000000000
+      internalID: -6963145285915247237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nocturnus_44
+      rect:
+        serializedVersion: 2
+        x: 599
+        y: 239
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d612981339c13ae60800000000000000
+      internalID: 7972247183892750701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nocturnus_45
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 143
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fb011ab5aacbee30800000000000000
+      internalID: 4533940263018630129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nocturnus_46
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 143
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6436dfe485207f9e0800000000000000
+      internalID: -1587797765319204026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nocturnus_47
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 143
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02f1786d209c9ff50800000000000000
+      internalID: 6915779716830404384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nocturnus_48
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 143
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8be97a4d46f331020800000000000000
+      internalID: 2311260736068230840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nocturnus_49
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 143
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 354218321dc0c27c0800000000000000
+      internalID: -4094883868803259309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nocturnus_50
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 143
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa89b58da578eeea0800000000000000
+      internalID: -5841582842406266710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nocturnus_51
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 143
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f908b3c8c7478ef20800000000000000
+      internalID: 3452137192656961695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nocturnus_52
+      rect:
+        serializedVersion: 2
+        x: 343
+        y: 143
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c5ff3c1876904cd0800000000000000
+      internalID: -2575893544241728056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nocturnus_53
+      rect:
+        serializedVersion: 2
+        x: 375
+        y: 143
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 936c778121f33ba50800000000000000
+      internalID: 6535636831197185593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nocturnus_54
+      rect:
+        serializedVersion: 2
+        x: 455
+        y: 143
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac6d613a887ad2af0800000000000000
+      internalID: -419494984982014262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nocturnus_55
+      rect:
+        serializedVersion: 2
+        x: 487
+        y: 143
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77ab6de301ee41540800000000000000
+      internalID: 4977865241692387959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nocturnus_56
+      rect:
+        serializedVersion: 2
+        x: 519
+        y: 143
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0dca97e8327c8f60800000000000000
+      internalID: 8037925023678909711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nocturnus_57
+      rect:
+        serializedVersion: 2
+        x: 551
+        y: 143
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e1933b49f9feb850800000000000000
+      internalID: 6394823370016526822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nocturnus_58
+      rect:
+        serializedVersion: 2
+        x: 599
+        y: 143
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88508d16b3e6f7400800000000000000
+      internalID: 324098899517638024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nocturnus_59
+      rect:
+        serializedVersion: 2
+        x: 631
+        y: 143
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6c088dbe63dd95f0800000000000000
+      internalID: -748209490493961105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nocturnus_60
+      rect:
+        serializedVersion: 2
+        x: 663
+        y: 143
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc7ae4dec4ead5070800000000000000
+      internalID: 8096819350504122319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Nocturnus_0: -5925746068282287237
+      Nocturnus_1: 724179552000102144
+      Nocturnus_10: -3302409105396693347
+      Nocturnus_11: -8412118228877077125
+      Nocturnus_12: -5150503303953646005
+      Nocturnus_13: -2340357436471936755
+      Nocturnus_14: 4729989776379760165
+      Nocturnus_15: 546381258838212070
+      Nocturnus_16: 7774465257136306291
+      Nocturnus_17: 3628336259641891184
+      Nocturnus_18: -3231783204577244787
+      Nocturnus_19: -3282501299686144344
+      Nocturnus_2: 5045437218449920021
+      Nocturnus_20: -471976803877573601
+      Nocturnus_21: -1770164174504624555
+      Nocturnus_22: -618112551824881058
+      Nocturnus_23: 5667184399096148510
+      Nocturnus_24: -4321428543842723708
+      Nocturnus_25: 7300194027721010522
+      Nocturnus_26: 7039146811150073567
+      Nocturnus_27: 4155005095445971583
+      Nocturnus_28: -8149376059255189314
+      Nocturnus_29: 8230514216658798641
+      Nocturnus_3: 1568247536366191910
+      Nocturnus_30: 108380161741797186
+      Nocturnus_31: 3452071733192163467
+      Nocturnus_32: -945039960942832564
+      Nocturnus_33: -6081187979804482565
+      Nocturnus_34: -1096085426760288060
+      Nocturnus_35: 2956652669667853039
+      Nocturnus_36: 4433658472557728544
+      Nocturnus_37: 8088357545638698898
+      Nocturnus_38: -1075546626546575945
+      Nocturnus_39: 6866595105963453547
+      Nocturnus_4: 7242855915409849571
+      Nocturnus_40: -5601616970156622698
+      Nocturnus_41: -4966150074360517388
+      Nocturnus_42: 7181183896150704068
+      Nocturnus_43: -6963145285915247237
+      Nocturnus_44: 7972247183892750701
+      Nocturnus_45: 4533940263018630129
+      Nocturnus_46: -1587797765319204026
+      Nocturnus_47: 6915779716830404384
+      Nocturnus_48: 2311260736068230840
+      Nocturnus_49: -4094883868803259309
+      Nocturnus_5: 1229208760924628885
+      Nocturnus_50: -5841582842406266710
+      Nocturnus_51: 3452137192656961695
+      Nocturnus_52: -2575893544241728056
+      Nocturnus_53: 6535636831197185593
+      Nocturnus_54: -419494984982014262
+      Nocturnus_55: 4977865241692387959
+      Nocturnus_56: 8037925023678909711
+      Nocturnus_57: 6394823370016526822
+      Nocturnus_58: 324098899517638024
+      Nocturnus_59: -748209490493961105
+      Nocturnus_6: -509166827784265193
+      Nocturnus_60: 8096819350504122319
+      Nocturnus_7: 2439483537836704780
+      Nocturnus_8: 68816628152809275
+      Nocturnus_9: -1889755399285228307
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

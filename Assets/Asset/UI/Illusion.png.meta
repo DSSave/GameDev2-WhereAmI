@@ -1,0 +1,1326 @@
+fileFormatVersion: 2
+guid: edc778db029059c47975635b90a21b30
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 273693468628265132
+    second: Illusion_0
+  - first:
+      213: -553686020100021101
+    second: Illusion_1
+  - first:
+      213: -1125788230032921048
+    second: Illusion_2
+  - first:
+      213: 4697552976167011583
+    second: Illusion_3
+  - first:
+      213: -2295030640693351481
+    second: Illusion_4
+  - first:
+      213: -5026758879860551233
+    second: Illusion_5
+  - first:
+      213: 8749993666628653484
+    second: Illusion_6
+  - first:
+      213: -8946265138944205588
+    second: Illusion_7
+  - first:
+      213: 1214830115125831535
+    second: Illusion_8
+  - first:
+      213: 8410730552535972733
+    second: Illusion_9
+  - first:
+      213: 542168005524755752
+    second: Illusion_10
+  - first:
+      213: -8703448807244610044
+    second: Illusion_11
+  - first:
+      213: 6740640551983513895
+    second: Illusion_12
+  - first:
+      213: 4936639877443684036
+    second: Illusion_13
+  - first:
+      213: -7990868975991636407
+    second: Illusion_14
+  - first:
+      213: 7042932887943906862
+    second: Illusion_15
+  - first:
+      213: -8501987624247623041
+    second: Illusion_16
+  - first:
+      213: 4415359178273598175
+    second: Illusion_17
+  - first:
+      213: -7537941227989592332
+    second: Illusion_18
+  - first:
+      213: -5892189253978645245
+    second: Illusion_19
+  - first:
+      213: -1418453199407548641
+    second: Illusion_20
+  - first:
+      213: 7493411760345948065
+    second: Illusion_21
+  - first:
+      213: -4250687576704042989
+    second: Illusion_22
+  - first:
+      213: -268142022497635590
+    second: Illusion_23
+  - first:
+      213: -4049337795808457366
+    second: Illusion_24
+  - first:
+      213: 7851571734907085359
+    second: Illusion_25
+  - first:
+      213: 4177155659914530759
+    second: Illusion_26
+  - first:
+      213: 5989721964535065371
+    second: Illusion_27
+  - first:
+      213: 5311692524634216121
+    second: Illusion_28
+  - first:
+      213: 1489598255884914879
+    second: Illusion_29
+  - first:
+      213: 9082680310708986579
+    second: Illusion_30
+  - first:
+      213: -8259597055709848185
+    second: Illusion_31
+  - first:
+      213: 624225669089213314
+    second: Illusion_32
+  - first:
+      213: 4557634226660622562
+    second: Illusion_33
+  - first:
+      213: -6723596240268457093
+    second: Illusion_34
+  - first:
+      213: 2882123723936217739
+    second: Illusion_35
+  - first:
+      213: 2167069939063795738
+    second: Illusion_36
+  - first:
+      213: 3399818413298811641
+    second: Illusion_37
+  - first:
+      213: 4949685751266599207
+    second: Illusion_38
+  - first:
+      213: -2645525164558853670
+    second: Illusion_39
+  - first:
+      213: -3401153789468846184
+    second: Illusion_40
+  - first:
+      213: 4864553297571911170
+    second: Illusion_41
+  - first:
+      213: -7311970266258336832
+    second: Illusion_42
+  - first:
+      213: 2572289592921161689
+    second: Illusion_43
+  - first:
+      213: 6726796838580062469
+    second: Illusion_44
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Illusion_0
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 455
+        width: 26
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca8aee672ca5cc300800000000000000
+      internalID: 273693468628265132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Illusion_1
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 455
+        width: 34
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 394a6de8f79e058f0800000000000000
+      internalID: -553686020100021101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Illusion_2
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 455
+        width: 26
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82e6298c1956060f0800000000000000
+      internalID: -1125788230032921048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Illusion_3
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 455
+        width: 26
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff4830a0b8f013140800000000000000
+      internalID: 4697552976167011583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Illusion_4
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 455
+        width: 34
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cbe5d8bac96620e0800000000000000
+      internalID: -2295030640693351481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Illusion_5
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 455
+        width: 26
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb11f528e6d5d3ab0800000000000000
+      internalID: -5026758879860551233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Illusion_6
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 455
+        width: 26
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca1915e51e83e6970800000000000000
+      internalID: 8749993666628653484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Illusion_7
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 455
+        width: 26
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cec15c6614b78d380800000000000000
+      internalID: -8946265138944205588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Illusion_8
+      rect:
+        serializedVersion: 2
+        x: 527
+        y: 487
+        width: 26
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f67a582ad81fbd010800000000000000
+      internalID: 1214830115125831535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Illusion_9
+      rect:
+        serializedVersion: 2
+        x: 559
+        y: 487
+        width: 26
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7b7e6520eae8b470800000000000000
+      internalID: 8410730552535972733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Illusion_10
+      rect:
+        serializedVersion: 2
+        x: 591
+        y: 487
+        width: 34
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82592e1bdea268700800000000000000
+      internalID: 542168005524755752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Illusion_11
+      rect:
+        serializedVersion: 2
+        x: 631
+        y: 487
+        width: 34
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40643633c63273780800000000000000
+      internalID: -8703448807244610044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Illusion_12
+      rect:
+        serializedVersion: 2
+        x: 671
+        y: 487
+        width: 26
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 721029b5ed09b8d50800000000000000
+      internalID: 6740640551983513895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Illusion_13
+      rect:
+        serializedVersion: 2
+        x: 703
+        y: 487
+        width: 34
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c60f0720d7728440800000000000000
+      internalID: 4936639877443684036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Illusion_14
+      rect:
+        serializedVersion: 2
+        x: 375
+        y: 431
+        width: 26
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94e3457f00bba1190800000000000000
+      internalID: -7990868975991636407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Illusion_15
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 431
+        width: 26
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2600d285268db160800000000000000
+      internalID: 7042932887943906862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Illusion_16
+      rect:
+        serializedVersion: 2
+        x: 439
+        y: 431
+        width: 26
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7204fb1d4fd20a80800000000000000
+      internalID: -8501987624247623041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Illusion_17
+      rect:
+        serializedVersion: 2
+        x: 471
+        y: 431
+        width: 34
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fda22c077c1864d30800000000000000
+      internalID: 4415359178273598175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Illusion_18
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 287
+        width: 26
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f698ef046ad36790800000000000000
+      internalID: -7537941227989592332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Illusion_19
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 287
+        width: 34
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30d9a37771dba3ea0800000000000000
+      internalID: -5892189253978645245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Illusion_20
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 287
+        width: 26
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f17fbc69454a05ce0800000000000000
+      internalID: -1418453199407548641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Illusion_21
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 287
+        width: 26
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1af97235b42fdf760800000000000000
+      internalID: 7493411760345948065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Illusion_22
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 287
+        width: 26
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 318b36b8b268205c0800000000000000
+      internalID: -4250687576704042989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Illusion_23
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 311
+        width: 34
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af27caf404e574cf0800000000000000
+      internalID: -268142022497635590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Illusion_24
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 311
+        width: 26
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6d0641aabcddc7c0800000000000000
+      internalID: -4049337795808457366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Illusion_25
+      rect:
+        serializedVersion: 2
+        x: 359
+        y: 311
+        width: 34
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2262abb4e266fc60800000000000000
+      internalID: 7851571734907085359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Illusion_26
+      rect:
+        serializedVersion: 2
+        x: 399
+        y: 311
+        width: 34
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cfc7b0f0fc38f930800000000000000
+      internalID: 4177155659914530759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Illusion_27
+      rect:
+        serializedVersion: 2
+        x: 439
+        y: 311
+        width: 26
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1ba77f4464cf1350800000000000000
+      internalID: 5989721964535065371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Illusion_28
+      rect:
+        serializedVersion: 2
+        x: 471
+        y: 311
+        width: 42
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b69be6653ce6b940800000000000000
+      internalID: 5311692524634216121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Illusion_29
+      rect:
+        serializedVersion: 2
+        x: 463
+        y: 247
+        width: 26
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb0df04b8bd1ca410800000000000000
+      internalID: 1489598255884914879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Illusion_30
+      rect:
+        serializedVersion: 2
+        x: 495
+        y: 247
+        width: 34
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d26e38de992c0e70800000000000000
+      internalID: 9082680310708986579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Illusion_31
+      rect:
+        serializedVersion: 2
+        x: 535
+        y: 247
+        width: 26
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78d5d823d34006d80800000000000000
+      internalID: -8259597055709848185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Illusion_32
+      rect:
+        serializedVersion: 2
+        x: 567
+        y: 247
+        width: 26
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28b3eb150f1b9a800800000000000000
+      internalID: 624225669089213314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Illusion_33
+      rect:
+        serializedVersion: 2
+        x: 599
+        y: 247
+        width: 34
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e0c4488e28ff3f30800000000000000
+      internalID: 4557634226660622562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Illusion_34
+      rect:
+        serializedVersion: 2
+        x: 639
+        y: 247
+        width: 26
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7b85a5b7dcf0b2a0800000000000000
+      internalID: -6723596240268457093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Illusion_35
+      rect:
+        serializedVersion: 2
+        x: 671
+        y: 247
+        width: 34
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8ab1fbb14c5ff720800000000000000
+      internalID: 2882123723936217739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Illusion_36
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 159
+        width: 26
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a103351c0aaf21e10800000000000000
+      internalID: 2167069939063795738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Illusion_37
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 159
+        width: 26
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f2028975d49e2f20800000000000000
+      internalID: 3399818413298811641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Illusion_38
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 159
+        width: 34
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 721ee0a57f0d0b440800000000000000
+      internalID: 4949685751266599207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Illusion_39
+      rect:
+        serializedVersion: 2
+        x: 399
+        y: 127
+        width: 34
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad9dc1221e4394bd0800000000000000
+      internalID: -2645525164558853670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Illusion_40
+      rect:
+        serializedVersion: 2
+        x: 439
+        y: 127
+        width: 34
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8975c3806acacc0d0800000000000000
+      internalID: -3401153789468846184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Illusion_41
+      rect:
+        serializedVersion: 2
+        x: 479
+        y: 127
+        width: 26
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2069abc537d528340800000000000000
+      internalID: 4864553297571911170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Illusion_42
+      rect:
+        serializedVersion: 2
+        x: 511
+        y: 127
+        width: 26
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c3147788c9a68a90800000000000000
+      internalID: -7311970266258336832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Illusion_43
+      rect:
+        serializedVersion: 2
+        x: 543
+        y: 127
+        width: 34
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9dfff7591cb92b320800000000000000
+      internalID: 2572289592921161689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Illusion_44
+      rect:
+        serializedVersion: 2
+        x: 583
+        y: 127
+        width: 26
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50909c7a5126a5d50800000000000000
+      internalID: 6726796838580062469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Illusion_0: 273693468628265132
+      Illusion_1: -553686020100021101
+      Illusion_10: 542168005524755752
+      Illusion_11: -8703448807244610044
+      Illusion_12: 6740640551983513895
+      Illusion_13: 4936639877443684036
+      Illusion_14: -7990868975991636407
+      Illusion_15: 7042932887943906862
+      Illusion_16: -8501987624247623041
+      Illusion_17: 4415359178273598175
+      Illusion_18: -7537941227989592332
+      Illusion_19: -5892189253978645245
+      Illusion_2: -1125788230032921048
+      Illusion_20: -1418453199407548641
+      Illusion_21: 7493411760345948065
+      Illusion_22: -4250687576704042989
+      Illusion_23: -268142022497635590
+      Illusion_24: -4049337795808457366
+      Illusion_25: 7851571734907085359
+      Illusion_26: 4177155659914530759
+      Illusion_27: 5989721964535065371
+      Illusion_28: 5311692524634216121
+      Illusion_29: 1489598255884914879
+      Illusion_3: 4697552976167011583
+      Illusion_30: 9082680310708986579
+      Illusion_31: -8259597055709848185
+      Illusion_32: 624225669089213314
+      Illusion_33: 4557634226660622562
+      Illusion_34: -6723596240268457093
+      Illusion_35: 2882123723936217739
+      Illusion_36: 2167069939063795738
+      Illusion_37: 3399818413298811641
+      Illusion_38: 4949685751266599207
+      Illusion_39: -2645525164558853670
+      Illusion_4: -2295030640693351481
+      Illusion_40: -3401153789468846184
+      Illusion_41: 4864553297571911170
+      Illusion_42: -7311970266258336832
+      Illusion_43: 2572289592921161689
+      Illusion_44: 6726796838580062469
+      Illusion_5: -5026758879860551233
+      Illusion_6: 8749993666628653484
+      Illusion_7: -8946265138944205588
+      Illusion_8: 1214830115125831535
+      Illusion_9: 8410730552535972733
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

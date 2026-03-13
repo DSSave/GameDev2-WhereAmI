@@ -7,7 +7,7 @@ public class InteractionSystem : MonoBehaviour
 {
     [Header("UI References")]
     public GameObject hintPanel;
-    public TextMeshProUGUI hintText;
+    //public TextMeshProUGUI hintText;
 
     public GameObject passwordPanel;
     public TMP_InputField passwordInput;
@@ -75,8 +75,8 @@ public class InteractionSystem : MonoBehaviour
                 return;
             }
 
-            if (isPlayerNearbyHint) OpenHint(hintText.text);
-            else if (isPlayerNearbyDoor) OpenPasswordUI();
+            //if (isPlayerNearbyHint) OpenHint(hintText.text);
+            /*else*/ if (isPlayerNearbyDoor) OpenPasswordUI();
         }
     }
 
@@ -93,7 +93,7 @@ public class InteractionSystem : MonoBehaviour
     public void TriggerHintEnter(string text)
     {
         isPlayerNearbyHint = true;
-        hintText.text = text;
+        //hintText.text = text;
         if (!hasSeenHint) //ชนครั้งแรกแล้วขึ้น
         {
             OpenHint(text);

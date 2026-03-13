@@ -163,63 +163,6 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!1001 &123306137
-PrefabInstance:
-  m_ObjectHideFlags: 0
-  serializedVersion: 2
-  m_Modification:
-    serializedVersion: 3
-    m_TransformParent: {fileID: 0}
-    m_Modifications:
-    - target: {fileID: 196444703788545265, guid: e41aad03428ed8646a746dfc1cb0d12a, type: 3}
-      propertyPath: m_Name
-      value: GuilingLight
-      objectReference: {fileID: 0}
-    - target: {fileID: 8644160914901184848, guid: e41aad03428ed8646a746dfc1cb0d12a, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: -20.29
-      objectReference: {fileID: 0}
-    - target: {fileID: 8644160914901184848, guid: e41aad03428ed8646a746dfc1cb0d12a, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: 15.92
-      objectReference: {fileID: 0}
-    - target: {fileID: 8644160914901184848, guid: e41aad03428ed8646a746dfc1cb0d12a, type: 3}
-      propertyPath: m_LocalPosition.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 8644160914901184848, guid: e41aad03428ed8646a746dfc1cb0d12a, type: 3}
-      propertyPath: m_LocalRotation.w
-      value: 0.36650127
-      objectReference: {fileID: 0}
-    - target: {fileID: 8644160914901184848, guid: e41aad03428ed8646a746dfc1cb0d12a, type: 3}
-      propertyPath: m_LocalRotation.x
-      value: -0
-      objectReference: {fileID: 0}
-    - target: {fileID: 8644160914901184848, guid: e41aad03428ed8646a746dfc1cb0d12a, type: 3}
-      propertyPath: m_LocalRotation.y
-      value: -0
-      objectReference: {fileID: 0}
-    - target: {fileID: 8644160914901184848, guid: e41aad03428ed8646a746dfc1cb0d12a, type: 3}
-      propertyPath: m_LocalRotation.z
-      value: -0.93041754
-      objectReference: {fileID: 0}
-    - target: {fileID: 8644160914901184848, guid: e41aad03428ed8646a746dfc1cb0d12a, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 8644160914901184848, guid: e41aad03428ed8646a746dfc1cb0d12a, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 8644160914901184848, guid: e41aad03428ed8646a746dfc1cb0d12a, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.z
-      value: -137
-      objectReference: {fileID: 0}
-    m_RemovedComponents: []
-    m_RemovedGameObjects: []
-    m_AddedGameObjects: []
-    m_AddedComponents: []
-  m_SourcePrefab: {fileID: 100100000, guid: e41aad03428ed8646a746dfc1cb0d12a, type: 3}
 --- !u!1 &177183588
 GameObject:
   m_ObjectHideFlags: 0
@@ -385,15 +328,15 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 567432756259757890, guid: d5fab99bd298a73499989a598b84b18d, type: 3}
       propertyPath: m_text
-      value: Give me the TRUTH....
+      value: Unmask...
       objectReference: {fileID: 0}
     - target: {fileID: 567432756259757890, guid: d5fab99bd298a73499989a598b84b18d, type: 3}
       propertyPath: m_fontSize
-      value: 20
+      value: 30
       objectReference: {fileID: 0}
     - target: {fileID: 567432756259757890, guid: d5fab99bd298a73499989a598b84b18d, type: 3}
       propertyPath: m_fontSizeBase
-      value: 20
+      value: 30
       objectReference: {fileID: 0}
     - target: {fileID: 1241121860557603334, guid: d5fab99bd298a73499989a598b84b18d, type: 3}
       propertyPath: m_IsActive
@@ -403,14 +346,34 @@ PrefabInstance:
       propertyPath: m_Name
       value: FindAnswer
       objectReference: {fileID: 0}
+    - target: {fileID: 6119589059852675787, guid: d5fab99bd298a73499989a598b84b18d, type: 3}
+      propertyPath: m_Type
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6119589059852675787, guid: d5fab99bd298a73499989a598b84b18d, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 21300000, guid: 52e548e48319d5944b57dc067d5f4252, type: 3}
     - target: {fileID: 6206102157489319827, guid: d5fab99bd298a73499989a598b84b18d, type: 3}
       propertyPath: m_text
-      value: Count every spot.
+      value: First things First.
+      objectReference: {fileID: 0}
+    - target: {fileID: 6206102157489319827, guid: d5fab99bd298a73499989a598b84b18d, type: 3}
+      propertyPath: m_hasFontAssetChanged
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 7662001647565413691, guid: d5fab99bd298a73499989a598b84b18d, type: 3}
       propertyPath: m_text
-      value: COMMIT
+      value: ADMIT
       objectReference: {fileID: 0}
+    - target: {fileID: 8473611339863818075, guid: d5fab99bd298a73499989a598b84b18d, type: 3}
+      propertyPath: m_Type
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8473611339863818075, guid: d5fab99bd298a73499989a598b84b18d, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 21300000, guid: 3742ff99983f7de468f443a38db3c16b, type: 3}
     - target: {fileID: 8599096496105578702, guid: d5fab99bd298a73499989a598b84b18d, type: 3}
       propertyPath: m_Pivot.x
       value: 0
@@ -533,15 +496,15 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 597365042410090676, guid: 7f5f502eb10a6c349a40841197002fac, type: 3}
       propertyPath: hintMessage
-      value: Count every spot.
+      value: First things First.
       objectReference: {fileID: 0}
     - target: {fileID: 597365042410090676, guid: 7f5f502eb10a6c349a40841197002fac, type: 3}
       propertyPath: doorPassword
-      value: Nocturnus
+      value: 'Illusion '
       objectReference: {fileID: 0}
     - target: {fileID: 597365042410090676, guid: 7f5f502eb10a6c349a40841197002fac, type: 3}
       propertyPath: doorQuestion
-      value: Count every spot.
+      value: First things First.
       objectReference: {fileID: 0}
     - target: {fileID: 1423788695312548078, guid: 7f5f502eb10a6c349a40841197002fac, type: 3}
       propertyPath: m_LocalPosition.x
@@ -585,15 +548,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4983355284931665004, guid: 7f5f502eb10a6c349a40841197002fac, type: 3}
       propertyPath: hintMessage
-      value: Count every spot.
+      value: First things First.
       objectReference: {fileID: 0}
     - target: {fileID: 4983355284931665004, guid: 7f5f502eb10a6c349a40841197002fac, type: 3}
       propertyPath: doorPassword
-      value: Nocturnus
+      value: 'Illusion '
       objectReference: {fileID: 0}
     - target: {fileID: 4983355284931665004, guid: 7f5f502eb10a6c349a40841197002fac, type: 3}
       propertyPath: doorQuestion
-      value: Count every spot.
+      value: First things First.
       objectReference: {fileID: 0}
     - target: {fileID: 8351499492943575058, guid: 7f5f502eb10a6c349a40841197002fac, type: 3}
       propertyPath: m_Name
@@ -1118,7 +1081,15 @@ PrefabInstance:
     - target: {fileID: 484990453698900942, guid: c805b365260878b47b2768e4e65f27c2, type: 3}
       propertyPath: m_Texture
       value: 
-      objectReference: {fileID: 2800000, guid: cac65372ac0bfb44480c78bc68a1d838, type: 3}
+      objectReference: {fileID: 2800000, guid: edc778db029059c47975635b90a21b30, type: 3}
+    - target: {fileID: 978710876171850525, guid: c805b365260878b47b2768e4e65f27c2, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: -14
+      objectReference: {fileID: 0}
+    - target: {fileID: 2482235354442253236, guid: c805b365260878b47b2768e4e65f27c2, type: 3}
+      propertyPath: m_Name
+      value: Lvl2-1
+      objectReference: {fileID: 0}
     - target: {fileID: 6504486238379268266, guid: c805b365260878b47b2768e4e65f27c2, type: 3}
       propertyPath: m_IsActive
       value: 0
@@ -1433,4 +1404,3 @@ SceneRoots:
   - {fileID: 1846050137}
   - {fileID: 263078271}
   - {fileID: 1933732127}
-  - {fileID: 123306137}

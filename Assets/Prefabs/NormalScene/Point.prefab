@@ -151,9 +151,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TriggerZone
   type: 1
-  hintMessage: Roll for it.
-  doorQuestion: Roll for it.
-  doorPassword: Narcotic
+  hintMessage: Mareridt
+  doorQuestion: What is the key?
+  doorPassword: Mareridt
   nextLevelIndex: 1
 --- !u!1 &1950169837442846586
 GameObject:
@@ -15672,7 +15672,7 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 11.778067, y: -5.017555}
+  m_Offset: {x: 11.803301, y: -4.655876}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
@@ -15682,7 +15682,7 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 4.48267, y: 4.019955}
+  m_Size: {x: 7.1910515, y: 4.810602}
   m_EdgeRadius: 0
 --- !u!114 &597365042410090676
 MonoBehaviour:
@@ -15697,7 +15697,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TriggerZone
   type: 0
-  hintMessage: Roll for it.
-  doorQuestion: Roll for it.
-  doorPassword: Narcotic
+  hintMessage: Mareridt
+  doorQuestion: What is the key?
+  doorPassword: Mareridt
   nextLevelIndex: 1

@@ -1,5 +1,6 @@
 using UnityEngine;
 using UnityEngine.InputSystem;
+using UnityEngine.SceneManagement;
 
 public class PlayerController : MonoBehaviour
 {
@@ -16,13 +17,22 @@ public class PlayerController : MonoBehaviour
     private bool facingRight = true;
 
     public bool canMove = true;
+    public bool isInverted = false;
+
 
     void Start()
     {
         rb = GetComponent<Rigidbody2D>();
         rb.drag = drag;
 
-        
+        if (SceneManager.GetActiveScene().name == "Level2-2")
+        {
+            isInverted = true;
+        }
+        else
+        {
+            isInverted = false;
+        }
     }
 
     void Update()
@@ -34,6 +44,11 @@ public class PlayerController : MonoBehaviour
         }
 
         inputX = Input.GetAxisRaw("Horizontal");
+
+        if (isInverted)
+        {
+            inputX = -inputX;
+        }
 
         HandleFlip();
         /*Debug.Log(
@@ -77,6 +92,4 @@ public class PlayerController : MonoBehaviour
         scale.x *= -1;
         transform.localScale = scale;
     }
-
-
 }

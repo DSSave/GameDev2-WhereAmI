@@ -132,6 +132,10 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 1305394788}
     - target: {fileID: 2636951787999747163, guid: 3ef90186e4843d04abd2da42bd100fc7, type: 3}
+      propertyPath: mainCamera
+      value: 
+      objectReference: {fileID: 1539036637}
+    - target: {fileID: 2636951787999747163, guid: 3ef90186e4843d04abd2da42bd100fc7, type: 3}
       propertyPath: questionText
       value: 
       objectReference: {fileID: 1481691082}

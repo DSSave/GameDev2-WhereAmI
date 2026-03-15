@@ -1,4 +1,4 @@
-using UnityEngine;
+Ôªøusing UnityEngine;
 using TMPro;
 using Unity.Cinemachine;
 using System.Collections;
@@ -16,26 +16,26 @@ public class InteractionSystem : MonoBehaviour
 
     [Header("Cameras Shake")]
     public CinemachineCamera mainCamera;
-    public float shakeDuration = 0.5f; //√–¬–‡«≈“ —Ëπ
-    public float shakeIntensity = 2.0f; //§«“¡·√ß°“√ —Ëπ
+    public float shakeDuration = 0.5f; //‡∏£‡∏∞‡∏¢‡∏∞‡πÄ‡∏ß‡∏•‡∏≤‡∏™‡∏±‡πà‡∏ô
+    public float shakeIntensity = 2.0f; //‡∏Ñ‡∏ß‡∏≤‡∏°‡πÅ‡∏£‡∏á‡∏Å‡∏≤‡∏£‡∏™‡∏±‡πà‡∏ô
 
     [Space(10)]
-    public float uiShakeIntensity = 10.0f; //§«“¡·√ß°“√ —Ëπ UI
-    public float uiShakeDuration = 0.5f; //√–¬–‡«≈“ —Ëπ UI
+    public float uiShakeIntensity = 10.0f; //‡∏Ñ‡∏ß‡∏≤‡∏°‡πÅ‡∏£‡∏á‡∏Å‡∏≤‡∏£‡∏™‡∏±‡πà‡∏ô UI
+    public float uiShakeDuration = 0.5f; //‡∏£‡∏∞‡∏¢‡∏∞‡πÄ‡∏ß‡∏•‡∏≤‡∏™‡∏±‡πà‡∏ô UI
 
-    // µ—«·ª√‡™Á§ ∂“π–
+    // ‡∏ï‡∏±‡∏ß‡πÅ‡∏õ‡∏£‡πÄ‡∏ä‡πá‡∏Ñ‡∏™‡∏ñ‡∏≤‡∏ô‡∏∞
     private bool isPlayerNearbyHint = false;
     private bool isPlayerNearbyDoor = false;
-    private bool hasSeenHint = false; // ‡™Á§«Ë“™π§√—Èß·√°‰À¡
-    private bool hasSeenDoor = false; // ‡™Á§«Ë“™πª√–µŸ§√—Èß·√°‰À¡
+    private bool hasSeenHint = false; // ‡πÄ‡∏ä‡πá‡∏Ñ‡∏ß‡πà‡∏≤‡∏ä‡∏ô‡∏Ñ‡∏£‡∏±‡πâ‡∏á‡πÅ‡∏£‡∏Å‡πÑ‡∏´‡∏°
+    private bool hasSeenDoor = false; // ‡πÄ‡∏ä‡πá‡∏Ñ‡∏ß‡πà‡∏≤‡∏ä‡∏ô‡∏õ‡∏£‡∏∞‡∏ï‡∏π‡∏Ñ‡∏£‡∏±‡πâ‡∏á‡πÅ‡∏£‡∏Å‡πÑ‡∏´‡∏°
 
-    // ¢ÈÕ¡Ÿ≈¢ÕßªÈ“¬/ª√–µŸ ∑’ËºŸÈ‡≈Ëπ°”≈—ß¬◊πÕ¬ŸË
+    // ‡∏Ç‡πâ‡∏≠‡∏°‡∏π‡∏•‡∏Ç‡∏≠‡∏á‡∏õ‡πâ‡∏≤‡∏¢/‡∏õ‡∏£‡∏∞‡∏ï‡∏π ‡∏ó‡∏µ‡πà‡∏ú‡∏π‡πâ‡πÄ‡∏•‡πà‡∏ô‡∏Å‡∏≥‡∏•‡∏±‡∏á‡∏¢‡∏∑‡∏ô‡∏≠‡∏¢‡∏π‡πà
     private string currentHintText;
     private string currentCorrectPassword;
     private int nextLevelIndex;
 
     private CinemachineBasicMultiChannelPerlin noiseComponent;
-    private float uiCooldown = 0f; // ªÈÕß°—π°“√‡º≈Õ°¥ªÿË¡‡ª‘¥/ª‘¥√—«Ê
+    private float uiCooldown = 0f; // ‡∏õ‡πâ‡∏≠‡∏á‡∏Å‡∏±‡∏ô‡∏Å‡∏≤‡∏£‡πÄ‡∏ú‡∏•‡∏≠‡∏Å‡∏î‡∏õ‡∏∏‡πà‡∏°‡πÄ‡∏õ‡∏¥‡∏î/‡∏õ‡∏¥‡∏î‡∏£‡∏±‡∏ß‡πÜ
     private PlayerController player;
 
     void Start()
@@ -51,34 +51,36 @@ public class InteractionSystem : MonoBehaviour
 
     void Update()
     {
-        // Õ—ª‡¥µ§Ÿ≈¥“«πÏ¢Õß UI
+        // ‡∏≠‡∏±‡∏õ‡πÄ‡∏î‡∏ï‡∏Ñ‡∏π‡∏•‡∏î‡∏≤‡∏ß‡∏ô‡πå‡∏Ç‡∏≠‡∏á UI
         if (uiCooldown > 0) uiCooldown -= Time.deltaTime;
 
         // ----------------------------------------------------
-        // °√≥’∑’Ë 1: ∂È“ÀπÈ“µË“ß Password ‡ª‘¥Õ¬ŸË (√ÕºŸÈ‡≈Ëπæ‘¡æÏ)
+        // ‡∏Å‡∏£‡∏ì‡∏µ‡∏ó‡∏µ‡πà 1: ‡∏ñ‡πâ‡∏≤‡∏´‡∏ô‡πâ‡∏≤‡∏ï‡πà‡∏≤‡∏á Password ‡πÄ‡∏õ‡∏¥‡∏î‡∏≠‡∏¢‡∏π‡πà (‡∏£‡∏≠‡∏ú‡∏π‡πâ‡πÄ‡∏•‡πà‡∏ô‡∏û‡∏¥‡∏°‡∏û‡πå)
         // ----------------------------------------------------
         if (passwordPanel.activeSelf)
         {
-            // ∂È“°¥ Enter „ÀÈ‡™Á§√À— ºË“π
+            // ‡∏ñ‡πâ‡∏≤‡∏Å‡∏î Enter ‡πÉ‡∏´‡πâ‡πÄ‡∏ä‡πá‡∏Ñ‡∏£‡∏´‡∏±‡∏™‡∏ú‡πà‡∏≤‡∏ô
             if (Input.GetKeyDown(KeyCode.Return) || Input.GetKeyDown(KeyCode.KeypadEnter))
             {
                 CheckPassword();
             }
-            return; // À¬ÿ¥°“√∑”ß“π Ë«πÕ◊Ëπ„π Update ™—Ë«§√“«‡æ◊ËÕ„ÀÈæ‘¡æÏ√À— ‰¥È ∫“¬Ê
+            return; // ‡∏´‡∏¢‡∏∏‡∏î‡∏Å‡∏≤‡∏£‡∏ó‡∏≥‡∏á‡∏≤‡∏ô‡∏™‡πà‡∏ß‡∏ô‡∏≠‡∏∑‡πà‡∏ô‡πÉ‡∏ô Update ‡∏ä‡∏±‡πà‡∏ß‡∏Ñ‡∏£‡∏≤‡∏ß‡πÄ‡∏û‡∏∑‡πà‡∏≠‡πÉ‡∏´‡πâ‡∏û‡∏¥‡∏°‡∏û‡πå‡∏£‡∏´‡∏±‡∏™‡πÑ‡∏î‡πâ‡∏™‡∏ö‡∏≤‡∏¢‡πÜ
         }
 
         // ----------------------------------------------------
-        // °√≥’∑’Ë 2: ∂È“ÀπÈ“µË“ß Hint (ªÈ“¬) ‡ª‘¥Õ¬ŸË
+        // ‡∏Å‡∏£‡∏ì‡∏µ‡∏ó‡∏µ‡πà 2: ‡∏ñ‡πâ‡∏≤‡∏´‡∏ô‡πâ‡∏≤‡∏ï‡πà‡∏≤‡∏á Hint (‡∏õ‡πâ‡∏≤‡∏¢) ‡πÄ‡∏õ‡∏¥‡∏î‡∏≠‡∏¢‡∏π‡πà
         // ----------------------------------------------------
         if (hintPanel.activeSelf && uiCooldown <= 0)
         {
-            // ‡™Á§«Ë“¡’°“√°¥ªÿË¡ E À√◊Õ‰¡Ë
+            // ‡πÄ‡∏ä‡πá‡∏Ñ‡∏ß‡πà‡∏≤‡∏°‡∏µ‡∏Å‡∏≤‡∏£‡∏Å‡∏î‡∏õ‡∏∏‡πà‡∏° E ‡∏´‡∏£‡∏∑‡∏≠‡πÑ‡∏°‡πà
             bool pressInteract = Input.GetKeyDown(KeyCode.E);
 
-            // ‡™Á§«Ë“¡’°“√¢¬—∫µ—«À√◊Õ‰¡Ë („™È√–∫∫ Input ·°π‡¥‘¡¢Õß§ÿ≥)
-            bool isMoving = Mathf.Abs(Input.GetAxis("Horizontal")) > 0.1f || Mathf.Abs(Input.GetAxis("Vertical")) > 0.1f;
+            // ‡πÄ‡∏ä‡πá‡∏Ñ‡∏ß‡πà‡∏≤‡∏°‡∏µ‡∏Å‡∏≤‡∏£‡∏Ç‡∏¢‡∏±‡∏ö‡∏ï‡∏±‡∏ß‡∏´‡∏£‡∏∑‡∏≠‡πÑ‡∏°‡πà (‡πÉ‡∏ä‡πâ‡∏£‡∏∞‡∏ö‡∏ö Input ‡πÅ‡∏Å‡∏ô‡πÄ‡∏î‡∏¥‡∏°‡∏Ç‡∏≠‡∏á‡∏Ñ‡∏∏‡∏ì)
+            bool isMoving = Mathf.Abs(Input.GetAxis("Horizontal")) > 0.1f ||
+                            Mathf.Abs(Input.GetAxis("Vertical")) > 0.1f ||
+                            Mathf.Abs(MobileMoveZone.currentMoveInput) > 0;
 
-            // ∂È“°¥ E À√◊Õ¡’°“√‡¥‘π „ÀÈª‘¥ÀπÈ“ Hint ∑—π∑’
+            // ‡∏ñ‡πâ‡∏≤‡∏Å‡∏î E ‡∏´‡∏£‡∏∑‡∏≠‡∏°‡∏µ‡∏Å‡∏≤‡∏£‡πÄ‡∏î‡∏¥‡∏ô ‡πÉ‡∏´‡πâ‡∏õ‡∏¥‡∏î‡∏´‡∏ô‡πâ‡∏≤ Hint ‡∏ó‡∏±‡∏ô‡∏ó‡∏µ
             if (pressInteract || isMoving)
             {
                 CloseUI();
@@ -87,50 +89,58 @@ public class InteractionSystem : MonoBehaviour
         }
 
         // ----------------------------------------------------
-        // °√≥’∑’Ë 3: ∂È“‰¡Ë¡’ UI Õ–‰√‡ª‘¥Õ¬ŸË‡≈¬ ·≈–ºŸÈ‡≈Ëπ¬◊πÕ¬ŸË„π√–¬–
+        // ‡∏Å‡∏£‡∏ì‡∏µ‡∏ó‡∏µ‡πà 3: ‡∏ñ‡πâ‡∏≤‡πÑ‡∏°‡πà‡∏°‡∏µ UI ‡∏≠‡∏∞‡πÑ‡∏£‡πÄ‡∏õ‡∏¥‡∏î‡∏≠‡∏¢‡∏π‡πà‡πÄ‡∏•‡∏¢ ‡πÅ‡∏•‡∏∞‡∏ú‡∏π‡πâ‡πÄ‡∏•‡πà‡∏ô‡∏¢‡∏∑‡∏ô‡∏≠‡∏¢‡∏π‡πà‡πÉ‡∏ô‡∏£‡∏∞‡∏¢‡∏∞
         // ----------------------------------------------------
         if (!hintPanel.activeSelf && !passwordPanel.activeSelf && uiCooldown <= 0)
         {
-            // ∂È“°¥ E „ÀÈ‡ª‘¥ UI µ“¡ ‘Ëß∑’Ë¬◊πÕ¬ŸË„°≈È
+            // ‡∏ñ‡πâ‡∏≤‡∏Å‡∏î E ‡πÉ‡∏´‡πâ‡πÄ‡∏õ‡∏¥‡∏î UI ‡∏ï‡∏≤‡∏°‡∏™‡∏¥‡πà‡∏á‡∏ó‡∏µ‡πà‡∏¢‡∏∑‡∏ô‡∏≠‡∏¢‡∏π‡πà‡πÉ‡∏Å‡∏•‡πâ
             if (Input.GetKeyDown(KeyCode.E))
             {
-                if (isPlayerNearbyHint)
-                {
-                    OpenHint(currentHintText);
-                }
-                else if (isPlayerNearbyDoor)
-                {
-                    OpenPasswordUI();
-                }
+                if (isPlayerNearbyHint) OpenHint(currentHintText);
+                else if (isPlayerNearbyDoor) OpenPasswordUI();
             }
         }
     }
 
-    // ==========================================
-    // √–∫∫°“√‡ª‘¥ / ª‘¥ UI ∑—Ë«‰ª
-    // ==========================================
-
-    //  —ËßÀ¬ÿ¥/‡¥‘π Player
-    void SetPlayerMovement(bool canMove)
+    public void OnInteractTapped(string targetType)
     {
-        if (player != null)
+        if (hintPanel.activeSelf || passwordPanel.activeSelf || uiCooldown > 0) return;
+
+        // ‡∏ñ‡πâ‡∏≤‡πÅ‡∏ï‡∏∞‡∏õ‡πâ‡∏≤‡∏¢ ‡πÅ‡∏•‡∏∞‡∏ú‡∏π‡πâ‡πÄ‡∏•‡πà‡∏ô‡∏¢‡∏∑‡∏ô‡∏≠‡∏¢‡∏π‡πà‡πÉ‡∏ô‡∏£‡∏∞‡∏¢‡∏∞
+        if (targetType == "Sign" && isPlayerNearbyHint)
         {
-            player.canMove = canMove;
+            OpenHint(currentHintText);
+        }
+        // ‡∏ñ‡πâ‡∏≤‡πÅ‡∏ï‡∏∞‡∏õ‡∏£‡∏∞‡∏ï‡∏π ‡πÅ‡∏•‡∏∞‡∏ú‡∏π‡πâ‡πÄ‡∏•‡πà‡∏ô‡∏¢‡∏∑‡∏ô‡∏≠‡∏¢‡∏π‡πà‡πÉ‡∏ô‡∏£‡∏∞‡∏¢‡∏∞
+        else if (targetType == "Door" && isPlayerNearbyDoor)
+        {
+            OpenPasswordUI();
         }
     }
 
-    // ª‘¥ UI ∑—ÈßÀ¡¥
+    // ==========================================
+    // ‡∏£‡∏∞‡∏ö‡∏ö‡∏Å‡∏≤‡∏£‡πÄ‡∏õ‡∏¥‡∏î / ‡∏õ‡∏¥‡∏î UI ‡∏ó‡∏±‡πà‡∏ß‡πÑ‡∏õ
+    // ==========================================
+
+    // ‡∏™‡∏±‡πà‡∏á‡∏´‡∏¢‡∏∏‡∏î/‡πÄ‡∏î‡∏¥‡∏ô Player
+    void SetPlayerMovement(bool canMove)
+    {
+        if(player == null) player = FindObjectOfType<PlayerController>();
+        if (player != null) player.canMove = canMove;
+    }
+
+    // ‡∏õ‡∏¥‡∏î UI ‡∏ó‡∏±‡πâ‡∏á‡∏´‡∏°‡∏î
     public void CloseUI()
     {
         hintPanel.SetActive(false);
         passwordPanel.SetActive(false);
 
-        uiCooldown = 0.3f; // ÀπË«ß‡«≈“ —ÈπÊ À≈—ßª‘¥
+        uiCooldown = 0.3f; // ‡∏´‡∏ô‡πà‡∏ß‡∏á‡πÄ‡∏ß‡∏•‡∏≤‡∏™‡∏±‡πâ‡∏ô‡πÜ ‡∏´‡∏•‡∏±‡∏á‡∏õ‡∏¥‡∏î
         SetPlayerMovement(true);
     }
 
     // ==========================================
-    // √–∫∫ ªÈ“¬ (Hint)
+    // ‡∏£‡∏∞‡∏ö‡∏ö ‡∏õ‡πâ‡∏≤‡∏¢ (Hint)
     // ==========================================
 
     public void TriggerHintEnter(string text)
@@ -138,7 +148,7 @@ public class InteractionSystem : MonoBehaviour
         isPlayerNearbyHint = true;
         currentHintText = text;
 
-        if (!hasSeenHint) //™π§√—Èß·√°„ÀÈ‡¥Èß‡ª‘¥‡Õß
+        if (!hasSeenHint) //‡∏ä‡∏ô‡∏Ñ‡∏£‡∏±‡πâ‡∏á‡πÅ‡∏£‡∏Å‡πÉ‡∏´‡πâ‡πÄ‡∏î‡πâ‡∏á‡πÄ‡∏õ‡∏¥‡∏î‡πÄ‡∏≠‡∏á
         {
             OpenHint(text);
             hasSeenHint = true;
@@ -148,7 +158,7 @@ public class InteractionSystem : MonoBehaviour
     public void TriggerHintExit()
     {
         isPlayerNearbyHint = false;
-        CloseUI(); // ‡¥‘πÕÕ°„ÀÈª‘¥
+        CloseUI(); // ‡πÄ‡∏î‡∏¥‡∏ô‡∏≠‡∏≠‡∏Å‡πÉ‡∏´‡πâ‡∏õ‡∏¥‡∏î
     }
 
     void OpenHint(string text)
@@ -156,10 +166,10 @@ public class InteractionSystem : MonoBehaviour
         hintPanel.SetActive(true);
         passwordPanel.SetActive(false);
 
-        // ∂È“§ÿ≥‡ª‘¥„™È hintText.text °Á Uncomment ∫√√∑—¥≈Ë“ßπ’È‰¥È‡≈¬§√—∫
+        // ‡∏ñ‡πâ‡∏≤‡∏Ñ‡∏∏‡∏ì‡πÄ‡∏õ‡∏¥‡∏î‡πÉ‡∏ä‡πâ hintText.text ‡∏Å‡πá Uncomment ‡∏ö‡∏£‡∏£‡∏ó‡∏±‡∏î‡∏•‡πà‡∏≤‡∏á‡∏ô‡∏µ‡πâ‡πÑ‡∏î‡πâ‡πÄ‡∏•‡∏¢‡∏Ñ‡∏£‡∏±‡∏ö
         // if(hintText != null) hintText.text = text;
 
-        uiCooldown = 0.3f; // ÀπË«ß‡«≈“ªÈÕß°—π°“√°¥ª‘¥∑—π∑’
+        uiCooldown = 0.3f; // ‡∏´‡∏ô‡πà‡∏ß‡∏á‡πÄ‡∏ß‡∏•‡∏≤‡∏õ‡πâ‡∏≠‡∏á‡∏Å‡∏±‡∏ô‡∏Å‡∏≤‡∏£‡∏Å‡∏î‡∏õ‡∏¥‡∏î‡∏ó‡∏±‡∏ô‡∏ó‡∏µ
         Cursor.lockState = CursorLockMode.None;
         Cursor.visible = true;
 
@@ -167,7 +177,7 @@ public class InteractionSystem : MonoBehaviour
     }
 
     // ==========================================
-    // √–∫∫ ª√–µŸ (Password Door)
+    // ‡∏£‡∏∞‡∏ö‡∏ö ‡∏õ‡∏£‡∏∞‡∏ï‡∏π (Password Door)
     // ==========================================
 
     public void TriggerDoorEnter(int levelToGo, string password, string question)
@@ -181,7 +191,7 @@ public class InteractionSystem : MonoBehaviour
     public void TriggerDoorExit()
     {
         isPlayerNearbyDoor = false;
-        CloseUI(); //‡¥‘πÕÕ°„ÀÈª‘¥
+        CloseUI(); //‡πÄ‡∏î‡∏¥‡∏ô‡∏≠‡∏≠‡∏Å‡πÉ‡∏´‡πâ‡∏õ‡∏¥‡∏î
     }
 
     void OpenPasswordUI()
@@ -189,8 +199,7 @@ public class InteractionSystem : MonoBehaviour
         passwordPanel.SetActive(true);
         hintPanel.SetActive(false);
 
-        passwordInput.text = ""; //‡§≈’¬√Ï™ËÕß°√Õ°
-        passwordInput.ActivateInputField(); // „ÀÈæ‘¡æÏ‰¥È‡≈¬
+        passwordInput.text = ""; //‡πÄ‡∏Ñ‡∏•‡∏µ‡∏¢‡∏£‡πå‡∏ä‡πà‡∏≠‡∏á‡∏Å‡∏£‡∏≠‡∏Å
 
         uiCooldown = 0.3f;
         Cursor.lockState = CursorLockMode.None;
@@ -204,7 +213,7 @@ public class InteractionSystem : MonoBehaviour
     {
         if (passwordInput.text.Trim().Equals(currentCorrectPassword, System.StringComparison.OrdinalIgnoreCase))
         {
-            // µÕ∫∂Ÿ°!
+            // ‡∏ï‡∏≠‡∏ö‡∏ñ‡∏π‡∏Å!
             Debug.Log("Password Correct! Moving to next random level...");
             CloseUI();
 
@@ -212,13 +221,13 @@ public class InteractionSystem : MonoBehaviour
 
             if (endingScript != null)
             {
-                // ∂È“¡’ (·ª≈«Ë“π’Ë§◊Õª√–µŸ¥Ë“π 7) -> „ÀÈ‚™«Ï UI ©“°®∫ 2 ∑“ß‡≈◊Õ°
+                // ‡∏ñ‡πâ‡∏≤‡∏°‡∏µ (‡πÅ‡∏õ‡∏•‡∏ß‡πà‡∏≤‡∏ô‡∏µ‡πà‡∏Ñ‡∏∑‡∏≠‡∏õ‡∏£‡∏∞‡∏ï‡∏π‡∏î‡πà‡∏≤‡∏ô 7) -> ‡πÉ‡∏´‡πâ‡πÇ‡∏ä‡∏ß‡πå UI ‡∏â‡∏≤‡∏Å‡∏à‡∏ö 2 ‡∏ó‡∏≤‡∏á‡πÄ‡∏•‡∏∑‡∏≠‡∏Å
                 Debug.Log("Triggering Ending Sequence!");
                 endingScript.ShowEndingUI();
             }
             else
             {
-                // ∂È“‰¡Ë¡’ (·ª≈«Ë“π’Ë§◊Õª√–µŸ¥Ë“π 1-6 ª°µ‘) -> „ÀÈ ÿË¡¥Ë“πµËÕ‰ªµ“¡ª°µ‘
+                // ‡∏ñ‡πâ‡∏≤‡πÑ‡∏°‡πà‡∏°‡∏µ (‡πÅ‡∏õ‡∏•‡∏ß‡πà‡∏≤‡∏ô‡∏µ‡πà‡∏Ñ‡∏∑‡∏≠‡∏õ‡∏£‡∏∞‡∏ï‡∏π‡∏î‡πà‡∏≤‡∏ô 1-6 ‡∏õ‡∏Å‡∏ï‡∏¥) -> ‡πÉ‡∏´‡πâ‡∏™‡∏∏‡πà‡∏°‡∏î‡πà‡∏≤‡∏ô‡∏ï‡πà‡∏≠‡πÑ‡∏õ‡∏ï‡∏≤‡∏°‡∏õ‡∏Å‡∏ï‡∏¥
                 if (GameManager.Instance != null)
                 {
                     GameManager.Instance.LevelCleared();
@@ -228,7 +237,7 @@ public class InteractionSystem : MonoBehaviour
         }
         else
         {
-            // µÕ∫º‘¥
+            // ‡∏ï‡∏≠‡∏ö‡∏ú‡∏¥‡∏î
             Debug.Log("Password Incorrect!");
             StartCoroutine(ShakeCamera());
             passwordInput.text = "";
@@ -243,7 +252,7 @@ public class InteractionSystem : MonoBehaviour
     }
 
     // ==========================================
-    // √–∫∫ Effect °“√ —Ëπ
+    // ‡∏£‡∏∞‡∏ö‡∏ö Effect ‡∏Å‡∏≤‡∏£‡∏™‡∏±‡πà‡∏ô
     // ==========================================
 
     IEnumerator ShakeUI(RectTransform targetUI)

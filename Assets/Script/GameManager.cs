@@ -55,6 +55,7 @@ public class GameManager : MonoBehaviour
         {
             Instance = this; // ถ้ายังไม่มี ให้ตัวนี้เป็นตัวหลัก
             DontDestroyOnLoad(gameObject); // สั่งห้ามทำลายเมื่อเปลี่ยน Scene
+            Screen.sleepTimeout = SleepTimeout.NeverSleep;
         }
         else
         {

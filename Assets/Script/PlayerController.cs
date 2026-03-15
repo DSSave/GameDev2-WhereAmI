@@ -63,6 +63,11 @@ public class PlayerController : MonoBehaviour
 
         inputX = Input.GetAxisRaw("Horizontal");
 
+        if (inputX == 0)
+        {
+            inputX = MobileMoveZone.currentMoveInput;
+        }
+
         if (isInverted)
         {
             inputX = -inputX;

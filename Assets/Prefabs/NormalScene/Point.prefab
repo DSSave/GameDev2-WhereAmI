@@ -12,6 +12,7 @@ GameObject:
   - component: {fileID: 1061618500792125396}
   - component: {fileID: 7765129188813784324}
   - component: {fileID: 4983355284931665004}
+  - component: {fileID: 5949373638987373348}
   m_Layer: 0
   m_Name: Door
   m_TagString: Untagged
@@ -155,6 +156,19 @@ MonoBehaviour:
   doorQuestion: Roll for it.
   doorPassword: Narcotic
   nextLevelIndex: 1
+--- !u!114 &5949373638987373348
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 524053088315706270}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 15da3c58227b8744099e09f3afa08ca7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TouchableInteractable
+  interactType: 1
 --- !u!1 &1950169837442846586
 GameObject:
   m_ObjectHideFlags: 0
@@ -15558,6 +15572,7 @@ GameObject:
   - component: {fileID: 7084578950669167561}
   - component: {fileID: 6610696466860773924}
   - component: {fileID: 597365042410090676}
+  - component: {fileID: 1627621415762631597}
   m_Layer: 0
   m_Name: Sign
   m_TagString: Untagged
@@ -15701,3 +15716,16 @@ MonoBehaviour:
   doorQuestion: Roll for it.
   doorPassword: Narcotic
   nextLevelIndex: 1
+--- !u!114 &1627621415762631597
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8855958498865950312}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 15da3c58227b8744099e09f3afa08ca7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TouchableInteractable
+  interactType: 0

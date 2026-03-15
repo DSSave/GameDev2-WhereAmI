@@ -19,20 +19,38 @@ public class PlayerController : MonoBehaviour
     public bool canMove = true;
     public bool isInverted = false;
 
+    private float inverseMultiplier = 1f;
 
-    void Start()
+    private void OnEnable()
     {
-        rb = GetComponent<Rigidbody2D>();
-        rb.drag = drag;
+        // สั่งให้ระบบคอยจับตาดูว่ามีการโหลด Scene ใหม่หรือไม่
+        SceneManager.sceneLoaded += OnSceneLoaded;
+    }
 
-        if (SceneManager.GetActiveScene().name == "Level2-2")
+    private void OnDisable()
+    {
+        // ยกเลิกการจับตาดูเมื่อตัวละครถูกลบ (ป้องกัน Error)
+        SceneManager.sceneLoaded -= OnSceneLoaded;
+    }
+
+    private void OnSceneLoaded(Scene scene, LoadSceneMode mode)
+    {
+        // ฟังก์ชันนี้จะทำงานแบบอัตโนมัติ "ทุกครั้งที่โหลดด่านใหม่เสร็จ"
+        if (scene.name == "Level2-2")
         {
             isInverted = true;
+            Debug.Log("เข้า Level2-2: เปิดโหมดเดินกลับด้าน (isInverted = true)");
         }
         else
         {
             isInverted = false;
         }
+    }
+
+    void Start()
+    {
+        rb = GetComponent<Rigidbody2D>();
+        rb.drag = drag;
     }
 
     void Update()

@@ -1,5 +1,6 @@
 using UnityEngine;
 using Unity.Cinemachine; // สำคัญมาก ต้องมีบรรทัดนี้
+using System.Collections;
 
 public class CameraFindPlayer : MonoBehaviour
 {
@@ -24,36 +25,44 @@ public class CameraFindPlayer : MonoBehaviour
         else
         {
             Debug.Log("เจอตัวกล้องแล้ว: " + vCam.name);
+            StartCoroutine(FindPlayerCoroutine());
+        }
+    }
+
+    private IEnumerator FindPlayerCoroutine()
+    {
+        while (target == null)
+        {
+            target = GameObject.FindGameObjectWithTag("Player");
+
+            // ถ้ายังหาไม่เจอ ให้รอ 1 เฟรมแล้วหาใหม่
+            if (target == null)
+            {
+                yield return null;
+            }
+        }
+
+        // เมื่อเจอตัวผู้เล่นแล้ว ให้ตั้งค่ากล้องติดตามทันที
+        if (vCam != null && target != null)
+        {
+            vCam.Follow = target.transform;
+
+            // สั่งให้กล้องวาร์ปไปหาผู้เล่นทันทีในครั้งแรก ป้องกันกล้องสวิงมาจากจุดอื่น
+            vCam.PreviousStateIsValid = false;
+
+            // จัดตำแหน่งกล้องเริ่มต้น
+            Vector3 snapPos = target.transform.position;
+            snapPos.z = vCam.transform.position.z;
+            vCam.transform.position = snapPos;
+
+            Debug.Log("กล้องจับ Player ได้แล้ว! (ID: " + target.GetInstanceID() + ")");
         }
     }
 
     void LateUpdate()
     {
-        // ถ้าไม่มีกล้อง ก็ทำงานไม่ได้
-        if (vCam == null) return;
-
-        // 2. ถ้ายังไม่มีเป้าหมาย (Player) ให้ค้นหา
-        if (target == null)
-        {
-            // ค้นหา Player จาก Tag (ต้องสะกดถูกเป๊ะๆ)
-            target = GameObject.FindGameObjectWithTag("Player");
-
-            if (target != null)
-            {
-                // 3. สั่งให้กล้องจับ Player
-                vCam.Follow = target.transform;
-                vCam.PreviousStateIsValid = false;
-
-                Vector3 snapPos = target.transform.position;
-                snapPos.z = vCam.transform.position.z; // รักษาระยะลึกของกล้องไว้
-                vCam.transform.position = snapPos;
-
-                Debug.Log("กล้องจับ Player ได้แล้ว! (ID: " + target.GetInstanceID() + ")");
-            }
-        }
-
-        // 4. (กันหลุด) เช็คย้ำว่าถ้าค่า Follow ว่างเปล่า ให้จับใส่ใหม่ทันที
-        if (vCam.Follow == null && target != null)
+        //(กันหลุด) เช็คย้ำว่าถ้าค่า Follow ว่างเปล่า ให้จับใส่ใหม่ทันที
+        if (vCam != null && vCam.Follow == null && target != null)
         {
             vCam.Follow = target.transform;
         }

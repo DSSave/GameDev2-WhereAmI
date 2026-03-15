@@ -9,6 +9,7 @@ public class InteractionSystem : MonoBehaviour
     public GameObject hintPanel;
     //public TextMeshProUGUI hintText;
 
+    [Space(10)]
     public GameObject passwordPanel;
     public TMP_InputField passwordInput;
     public TextMeshProUGUI questionText;
@@ -22,16 +23,19 @@ public class InteractionSystem : MonoBehaviour
     public float uiShakeIntensity = 10.0f; //ความแรงการสั่น UI
     public float uiShakeDuration = 0.5f; //ระยะเวลาสั่น UI
 
+    // ตัวแปรเช็คสถานะ
     private bool isPlayerNearbyHint = false;
     private bool isPlayerNearbyDoor = false;
-    private bool hasSeenHint = false; //เช็คว่าชนครั้งแรกไหม
+    private bool hasSeenHint = false; // เช็คว่าชนครั้งแรกไหม
+    private bool hasSeenDoor = false; // เช็คว่าชนประตูครั้งแรกไหม
 
-    private string currentCorrectPassword; // รหัสผ่านปัจจุบัน
-    private int nextLevelIndex; //ด่านที่จะไป
+    // ข้อมูลของป้าย/ประตู ที่ผู้เล่นกำลังยืนอยู่
+    private string currentHintText;
+    private string currentCorrectPassword;
+    private int nextLevelIndex;
+
     private CinemachineBasicMultiChannelPerlin noiseComponent;
-
-    private float openTimeStamp = 0f;
-
+    private float uiCooldown = 0f; // ป้องกันการเผลอกดปุ่มเปิด/ปิดรัวๆ
     private PlayerController player;
 
     void Start()
@@ -45,40 +49,66 @@ public class InteractionSystem : MonoBehaviour
         }
     }
 
-    // Update is called once per frame
     void Update()
     {
-        if (passwordPanel.activeSelf) //กด Enter
+        // อัปเดตคูลดาวน์ของ UI
+        if (uiCooldown > 0) uiCooldown -= Time.deltaTime;
+
+        // ----------------------------------------------------
+        // กรณีที่ 1: ถ้าหน้าต่าง Password เปิดอยู่ (รอผู้เล่นพิมพ์)
+        // ----------------------------------------------------
+        if (passwordPanel.activeSelf)
         {
+            // ถ้ากด Enter ให้เช็ครหัสผ่าน
             if (Input.GetKeyDown(KeyCode.Return) || Input.GetKeyDown(KeyCode.KeypadEnter))
             {
                 CheckPassword();
             }
+            return; // หยุดการทำงานส่วนอื่นใน Update ชั่วคราวเพื่อให้พิมพ์รหัสได้สบายๆ
+        }
+
+        // ----------------------------------------------------
+        // กรณีที่ 2: ถ้าหน้าต่าง Hint (ป้าย) เปิดอยู่
+        // ----------------------------------------------------
+        if (hintPanel.activeSelf && uiCooldown <= 0)
+        {
+            // เช็คว่ามีการกดปุ่ม E หรือไม่
+            bool pressInteract = Input.GetKeyDown(KeyCode.E);
+
+            // เช็คว่ามีการขยับตัวหรือไม่ (ใช้ระบบ Input แกนเดิมของคุณ)
+            bool isMoving = Mathf.Abs(Input.GetAxis("Horizontal")) > 0.1f || Mathf.Abs(Input.GetAxis("Vertical")) > 0.1f;
+
+            // ถ้ากด E หรือมีการเดิน ให้ปิดหน้า Hint ทันที
+            if (pressInteract || isMoving)
+            {
+                CloseUI();
+            }
             return;
         }
-        if (hintPanel.activeSelf) //เดินออก
+
+        // ----------------------------------------------------
+        // กรณีที่ 3: ถ้าไม่มี UI อะไรเปิดอยู่เลย และผู้เล่นยืนอยู่ในระยะ
+        // ----------------------------------------------------
+        if (!hintPanel.activeSelf && !passwordPanel.activeSelf && uiCooldown <= 0)
         {
-            if (Time.time > openTimeStamp + 3f)
+            // ถ้ากด E ให้เปิด UI ตามสิ่งที่ยืนอยู่ใกล้
+            if (Input.GetKeyDown(KeyCode.E))
             {
-                if (Mathf.Abs(Input.GetAxis("Horizontal")) > 0.1f ||
-                    Mathf.Abs(Input.GetAxis("Vertical")) > 0.1f)
+                if (isPlayerNearbyHint)
                 {
-                    CloseUI();
+                    OpenHint(currentHintText);
+                }
+                else if (isPlayerNearbyDoor)
+                {
+                    OpenPasswordUI();
                 }
             }
         }
-        if (Input.GetKeyDown(KeyCode.E)) //กด E
-        {
-            if (hintPanel.activeSelf || passwordPanel.activeSelf)
-            {
-                CloseUI();
-                return;
-            }
-
-            //if (isPlayerNearbyHint) OpenHint(hintText.text);
-            /*else*/ if (isPlayerNearbyDoor) OpenPasswordUI();
-        }
     }
+
+    // ==========================================
+    // ระบบการเปิด / ปิด UI ทั่วไป
+    // ==========================================
 
     // สั่งหยุด/เดิน Player
     void SetPlayerMovement(bool canMove)
@@ -89,35 +119,57 @@ public class InteractionSystem : MonoBehaviour
         }
     }
 
-    // ระบบ Hint
+    // ปิด UI ทั้งหมด
+    public void CloseUI()
+    {
+        hintPanel.SetActive(false);
+        passwordPanel.SetActive(false);
+
+        uiCooldown = 0.3f; // หน่วงเวลาสั้นๆ หลังปิด
+        SetPlayerMovement(true);
+    }
+
+    // ==========================================
+    // ระบบ ป้าย (Hint)
+    // ==========================================
+
     public void TriggerHintEnter(string text)
     {
         isPlayerNearbyHint = true;
-        //hintText.text = text;
-        if (!hasSeenHint) //ชนครั้งแรกแล้วขึ้น
+        currentHintText = text;
+
+        if (!hasSeenHint) //ชนครั้งแรกให้เด้งเปิดเอง
         {
             OpenHint(text);
             hasSeenHint = true;
         }
     }
+
     public void TriggerHintExit()
     {
         isPlayerNearbyHint = false;
-        CloseUI(); //เดินออก
+        CloseUI(); // เดินออกให้ปิด
     }
+
     void OpenHint(string text)
     {
         hintPanel.SetActive(true);
         passwordPanel.SetActive(false);
-        openTimeStamp = Time.time;
 
+        // ถ้าคุณเปิดใช้ hintText.text ก็ Uncomment บรรทัดล่างนี้ได้เลยครับ
+        // if(hintText != null) hintText.text = text;
+
+        uiCooldown = 0.3f; // หน่วงเวลาป้องกันการกดปิดทันที
         Cursor.lockState = CursorLockMode.None;
         Cursor.visible = true;
 
         SetPlayerMovement(false);
     }
 
-    // ระบบ Password
+    // ==========================================
+    // ระบบ ประตู (Password Door)
+    // ==========================================
+
     public void TriggerDoorEnter(int levelToGo, string password, string question)
     {
         isPlayerNearbyDoor = true;
@@ -125,11 +177,13 @@ public class InteractionSystem : MonoBehaviour
         currentCorrectPassword = password;
         if (questionText) questionText.text = question;
     }
+
     public void TriggerDoorExit()
     {
         isPlayerNearbyDoor = false;
-        CloseUI(); //เดินออก
+        CloseUI(); //เดินออกให้ปิด
     }
+
     void OpenPasswordUI()
     {
         passwordPanel.SetActive(true);
@@ -138,68 +192,84 @@ public class InteractionSystem : MonoBehaviour
         passwordInput.text = ""; //เคลียร์ช่องกรอก
         passwordInput.ActivateInputField(); // ให้พิมพ์ได้เลย
 
+        uiCooldown = 0.3f;
         Cursor.lockState = CursorLockMode.None;
         Cursor.visible = true;
 
         SetPlayerMovement(false);
     }
 
-    //Submit Password
+    // Submit Password
     public void CheckPassword()
     {
-        if(passwordInput.text.Trim().Equals(currentCorrectPassword, System.StringComparison.OrdinalIgnoreCase))
+        if (passwordInput.text.Trim().Equals(currentCorrectPassword, System.StringComparison.OrdinalIgnoreCase))
         {
-            //ถูกต้อง
-            Debug.Log("Password Correct! Load Level: " + nextLevelIndex);
+            // ตอบถูก!
+            Debug.Log("Password Correct! Moving to next random level...");
             CloseUI();
-            FindObjectOfType<LevelLoader>().LoadSpecificLevel(nextLevelIndex);
+
+            Ending endingScript = FindObjectOfType<Ending>();
+
+            if (endingScript != null)
+            {
+                // ถ้ามี (แปลว่านี่คือประตูด่าน 7) -> ให้โชว์ UI ฉากจบ 2 ทางเลือก
+                Debug.Log("Triggering Ending Sequence!");
+                endingScript.ShowEndingUI();
+            }
+            else
+            {
+                // ถ้าไม่มี (แปลว่านี่คือประตูด่าน 1-6 ปกติ) -> ให้สุ่มด่านต่อไปตามปกติ
+                if (GameManager.Instance != null)
+                {
+                    GameManager.Instance.LevelCleared();
+                }
+            }
+            // ------------------------------------------
         }
         else
         {
-            //ผิด
+            // ตอบผิด
             Debug.Log("Password Incorrect!");
             StartCoroutine(ShakeCamera());
-            passwordInput.text = ""; //เคลียร์ช่องกรอก
-            StartCoroutine(ShakeUI(passwordPanel.GetComponent<RectTransform>()));
+            passwordInput.text = "";
 
-            passwordInput.ActivateInputField(); //โฟกัสช่องกรอก
+            if (passwordPanel != null)
+            {
+                StartCoroutine(ShakeUI(passwordPanel.GetComponent<RectTransform>()));
+            }
+
+            passwordInput.ActivateInputField();
         }
     }
+
+    // ==========================================
+    // ระบบ Effect การสั่น
+    // ==========================================
 
     IEnumerator ShakeUI(RectTransform targetUI)
     {
         if (targetUI == null) yield break;
 
-        Vector3 originalPos = targetUI.anchoredPosition; // จำตำแหน่งเดิมไว้
+        Vector3 originalPos = targetUI.anchoredPosition;
         float elapsed = 0f;
 
         while (elapsed < uiShakeDuration)
         {
-            // สุ่มตำแหน่ง X, Y เล็กน้อย
             float x = Random.Range(-1f, 1f) * uiShakeIntensity;
             float y = Random.Range(-1f, 1f) * uiShakeIntensity;
 
             targetUI.anchoredPosition = originalPos + new Vector3(x, y, 0);
 
             elapsed += Time.deltaTime;
-            yield return null; // รอเฟรมถัดไป
+            yield return null;
         }
 
         targetUI.anchoredPosition = originalPos;
     }
 
-    // ปิด UI ทั้งหมด
-    public void CloseUI()
-    {
-        hintPanel.SetActive(false);
-        passwordPanel.SetActive(false);
-
-        SetPlayerMovement(true);
-    }
-
     IEnumerator ShakeCamera()
     {
-        if(noiseComponent != null)
+        if (noiseComponent != null)
         {
             noiseComponent.AmplitudeGain = shakeIntensity;
             yield return new WaitForSeconds(shakeDuration);

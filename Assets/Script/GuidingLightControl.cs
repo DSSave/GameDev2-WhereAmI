@@ -1,8 +1,14 @@
 using UnityEngine;
+using UnityEngine.SceneManagement;
+using System.Collections;
 
 public class GuidingLightControl : MonoBehaviour
 {
     public Transform playerTransform;
+
+    [Header("Level Settings (ด่านที่ไม่อยากให้มีแสง)")]
+    [Tooltip("พิมพ์ชื่อ Scene ที่ต้องการซ่อนแสงนำทาง")]
+    public string[] hiddenLevels;
 
     [Header("Position Settings")]
     public Vector3 offset = new Vector3(2f, 1f, 0f); // ระยะห่างจากผู้เล่น (X ควรเป็นค่าบวก)
@@ -16,20 +22,58 @@ public class GuidingLightControl : MonoBehaviour
     public float hoverSpeed = 2f; 
     public float hoverAmount = 0.15f; 
 
-    private float currentDirection; 
+    private float currentDirection = 1f; 
     private Vector3 currentVelocity; 
 
     void Start()
     {
-        if (playerTransform != null)
+        CheckIfHiddenInThisLevel();
+
+        if (gameObject.activeSelf && playerTransform == null)
         {
-            currentDirection = Mathf.Sign(playerTransform.localScale.x);
-            transform.position = CalculateTargetPosition(currentDirection);
+            StartCoroutine(FindPlayerCoroutine());
         }
     }
 
-    void LateUpdate() // ใช้ LateUpdate เพื่อให้ขยับหลังจาก Player ขยับเสร็จแล้ว (ลดอาการสั่น)
+    private void CheckIfHiddenInThisLevel()
     {
+        string currentSceneName = SceneManager.GetActiveScene().name;
+
+        foreach (string levelName in hiddenLevels)
+        {
+            if (currentSceneName == levelName)
+            {
+                // ถ้าชื่อตรงกัน ให้ปิดการทำงานของ Object แสงนี้ไปเลย
+                gameObject.SetActive(false);
+                Debug.Log("GuidingLight ถูกซ่อนในด่าน: " + currentSceneName);
+                return;
+            }
+        }
+    }
+
+    private IEnumerator FindPlayerCoroutine()
+    {
+        GameObject player = null;
+
+        // วนลูปหาจนกว่าจะเจอ Object ที่มี Tag ว่า "Player"
+        while (player == null)
+        {
+            player = GameObject.FindGameObjectWithTag("Player");
+            if (player == null)
+            {
+                yield return null; // รอ 1 เฟรมถ้ายังหาไม่เจอ
+            }
+        }
+
+        // เมื่อเจอแล้ว ให้เก็บค่า Transform และเซ็ตตำแหน่งเริ่มต้น
+        playerTransform = player.transform;
+        currentDirection = Mathf.Sign(playerTransform.localScale.x);
+        transform.position = CalculateTargetPosition(currentDirection);
+    }
+
+    void LateUpdate()
+    {
+        // ถ้ายังหา Player ไม่เจอ ให้รอไปก่อน
         if (playerTransform == null) return;
 
         float targetDirection = Mathf.Sign(playerTransform.localScale.x);

@@ -14,6 +14,7 @@ GameObject:
   - component: {fileID: 304908979344633964}
   - component: {fileID: 2217943104845706156}
   - component: {fileID: 7941921158989412365}
+  - component: {fileID: 7062695694736250020}
   m_Layer: 0
   m_Name: CinemachineCamera
   m_TagString: Untagged
@@ -160,3 +161,15 @@ MonoBehaviour:
   AmplitudeGain: 0
   FrequencyGain: 1.5
   m_NoiseOffsets: {x: -780.08704, y: 386.904, z: -49.496063}
+--- !u!114 &7062695694736250020
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8057503404172778105}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4eea4becdb6f7334e8eaeb39ad225262, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CameraFindPlayer

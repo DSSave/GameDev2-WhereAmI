@@ -98,6 +98,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::GuidingLightControl
   playerTransform: {fileID: 0}
+  hiddenLevels:
+  - Level3-1
+  - Level5-1
+  - Level7
   offset: {x: -8.5, y: 18, z: 0}
   smoothTime: 0.4
   rotationSpeed: 2

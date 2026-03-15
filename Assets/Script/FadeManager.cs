@@ -27,6 +27,11 @@ public class FadeManager : MonoBehaviour
         Instance = this;
         DontDestroyOnLoad(gameObject);
 
+        if (fadeImage != null && fadeImage.canvas != null)
+        {
+            DontDestroyOnLoad(fadeImage.canvas.gameObject);
+        }
+
         if (fadeImage)
         {
             Color c = fadeImage.color;
